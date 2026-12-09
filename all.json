@@ -267,7 +267,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250382_m_jpeg_1_e745e429-ecc2-42cf-8f56-2bd70a626fe2_1500x.jpg?v=1772558402",
               "group": "apl-ps-16-inch-macbook-pro-m5-pro",
               "color": "Silver",
-              "price": null
+              "price": 12499
             },
             {
               "name": "16-inch MacBook Pro M5 Pro",
@@ -275,7 +275,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250391_m_jpeg_1_b81b4769-3736-4cc8-8abb-83ab4f41efbe_1500x.jpg?v=1772558440",
               "group": "apl-ps-16-inch-macbook-pro-m5-pro",
               "color": "Space Black",
-              "price": null
+              "price": 12499
             },
             {
               "name": "16-inch MacBook Pro M5 Max",
@@ -283,7 +283,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db_1500x.jpg?v=1772558399",
               "group": "apl-ps-16-inch-macbook-pro-m5-max",
               "color": "Silver",
-              "price": null
+              "price": 18499
             },
             {
               "name": "16-inch MacBook Pro M5 Max",
@@ -291,7 +291,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250373_m_jpeg_1_bb4e1ff4-13d2-46ef-af25-433d901ea1a5_1500x.jpg?v=1772558401",
               "group": "apl-ps-16-inch-macbook-pro-m5-max",
               "color": "Space Black",
-              "price": null
+              "price": 18499
             },
             {
               "name": "14-inch MacBook Pro M5 Pro",
@@ -299,7 +299,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544_1500x.jpg?v=1772558400",
               "group": "apl-ps-14-inch-macbook-pro-m5-pro",
               "color": "Space Black",
-              "price": null
+              "price": 10299
             },
             {
               "name": "14-inch MacBook Pro M5 Pro",
@@ -307,7 +307,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250346_m_jpeg_1_1500x.jpg?v=1772558374",
               "group": "apl-ps-14-inch-macbook-pro-m5-pro",
               "color": "Silver",
-              "price": null
+              "price": 10299
             },
             {
               "name": "14-inch MacBook Pro M5 Max",
@@ -315,7 +315,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250337_m_jpeg_1_1500x.jpg?v=1772558335",
               "group": "apl-ps-14-inch-macbook-pro-m5-max",
               "color": "Space Black",
-              "price": null
+              "price": 17599
             },
             {
               "name": "14-inch MacBook Pro M5 Max",
@@ -323,7 +323,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250328_m_jpeg_1_1500x.jpg?v=1772558423",
               "group": "apl-ps-14-inch-macbook-pro-m5-max",
               "color": "Silver",
-              "price": null
+              "price": 17599
             },
             {
               "name": "14-inch MacBook Pro M5",
@@ -363,7 +363,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406_1500x.jpg?v=1705411344",
               "group": "apl-ps-16-inch-macbook-pro-m3-pro",
               "color": "Space Black",
-              "price": null
+              "price": 8999
             },
             {
               "name": "16-inch MacBook Pro M3 Pro",
@@ -371,7 +371,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_16_in_M3_Pro_Max_Silver_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705411478",
               "group": "apl-ps-16-inch-macbook-pro-m3-pro",
               "color": "Silver",
-              "price": null
+              "price": 8999
             },
             {
               "name": "14-inch MacBook Pro M3 Pro",
@@ -423,7 +423,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MAC_mini_M6_1500x.webp?v=1787895966",
               "group": "apl-ps-mac-mini-m6",
               "color": "Silver",
-              "price": null
+              "price": 3799
             },
             {
               "name": "Mac mini M4",
@@ -445,7 +445,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298126_m_jpeg_1_1500x.jpg?v=1772637565",
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Blush",
-              "price": null
+              "price": 2999
             },
             {
               "name": "13-inch MacBook Neo",
@@ -453,7 +453,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298146_m_jpeg_1_1500x.jpg?v=1772637563",
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Citrus",
-              "price": null
+              "price": 2999
             },
             {
               "name": "13-inch MacBook Neo",
@@ -461,7 +461,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298204_m_jpeg_1_1500x.jpg?v=1772637556",
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Indigo",
-              "price": null
+              "price": 2999
             },
             {
               "name": "13-inch MacBook Neo",
@@ -469,7 +469,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298226_m_jpeg_1_1500x.jpg?v=1772637570",
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Silver",
-              "price": null
+              "price": 2999
             }
           ],
           "is_collection": true
@@ -483,7 +483,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250173_m_jpeg_1_f9ee6311-2862-46fa-b8c6-d460975dc6cc_1500x.jpg?v=1772558396",
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Starlight",
-              "price": null
+              "price": 5799
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -491,7 +491,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250164_m_jpeg_1_873bb3da-f18c-4ca4-b9bf-9dd8b007490a_1500x.jpg?v=1772558372",
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Sky Blue",
-              "price": null
+              "price": 5799
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -499,7 +499,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250155_m_jpeg_1_e16cba5f-46cc-4940-9134-11cc23250a83_1500x.jpg?v=1772558398",
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Silver",
-              "price": null
+              "price": 5799
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -507,7 +507,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08_1500x.jpg?v=1772558419",
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Midnight",
-              "price": null
+              "price": 5799
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -515,7 +515,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c_1500x.jpg?v=1772558406",
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Starlight",
-              "price": null
+              "price": 4999
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -523,7 +523,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250128_m_jpeg_1_05cfb398-34fd-4622-bacc-8bb5bb94455a_1500x.jpg?v=1772558425",
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Sky Blue",
-              "price": null
+              "price": 4999
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -531,7 +531,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250119_m_jpeg_1_20024840-9efc-4044-842e-53948efbbf31_1500x.jpg?v=1772558407",
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Silver",
-              "price": null
+              "price": 4999
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -539,7 +539,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250110_m_jpeg_1_1500x.jpg?v=1772558312",
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Midnight",
-              "price": null
+              "price": 4999
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -547,7 +547,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Midnight_PDP_Image_Position_1__GBEN_609d8897-f564-4939-8cfc-476b5f3869a3_1500x.jpg?v=1709592749",
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Midnight",
-              "price": null
+              "price": 5299
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -555,7 +555,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Starlight_PDP_Image_Position_1__GBEN_afdee6d2-6d1d-4f74-abd2-cc7b7a2bad3a_1500x.jpg?v=1709592697",
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Starlight",
-              "price": null
+              "price": 5299
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -563,7 +563,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_1500x.jpg?v=1709592671",
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Space Gray",
-              "price": null
+              "price": 5299
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -571,7 +571,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Silver_PDP_Image_Position_1__GBEN_516aa240-9bb7-462a-8842-c3a0bf5ef771_1500x.jpg?v=1709592644",
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Silver",
-              "price": null
+              "price": 5299
             },
             {
               "name": "15-inch MacBook Air M2",
@@ -601,7 +601,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270972_m_jpeg_1_593653a9-0b0d-4a9c-b930-06b460c165d6_1500x.jpg?v=1772558408",
               "group": "machines_studio-display-2026",
               "color": "Standard glass",
-              "price": null
+              "price": 6499
             },
             {
               "name": "Studio Display",
@@ -609,7 +609,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270972_m_jpeg_1_1500x.jpg?v=1772558340",
               "group": "machines_studio-display-2026",
               "color": "Nano-texture glass",
-              "price": null
+              "price": 6499
             },
             {
               "name": "Studio Display XDR",
@@ -650,7 +650,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291492_m_jpeg_1_1500x.jpg?v=1760537573",
               "group": "apl-ps-11-inch-ipad-pro-m5",
               "color": "Space Black",
-              "price": null
+              "price": 5499
             },
             {
               "name": "11-inch iPad Pro M5",
@@ -658,7 +658,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291465_m_jpeg_1_1500x.jpg?v=1760537575",
               "group": "apl-ps-11-inch-ipad-pro-m5",
               "color": "Silver",
-              "price": null
+              "price": 5499
             },
             {
               "name": "13-inch iPad Pro M5",
@@ -666,7 +666,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291528_m_jpeg_1_4b33b1ce-2acd-4812-87e2-2f82299ffb7e_1500x.jpg?v=1760537610",
               "group": "apl-ps-13-inch-ipad-pro-m5",
               "color": "Space Black",
-              "price": null
+              "price": 6799
             },
             {
               "name": "13-inch iPad Pro M5",
@@ -674,7 +674,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291501_m_jpeg_1_1500x.jpg?v=1760537573",
               "group": "apl-ps-13-inch-ipad-pro-m5",
               "color": "Silver",
-              "price": null
+              "price": 6799
             },
             {
               "name": "2022 12.9-inch iPad Pro",
@@ -682,7 +682,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Space_Gray_PDP_Image_Position-1a__SG_c19f6723-2df4-43d6-9ecd-49eec8274e31_1500x.jpg?v=1705417710",
               "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
               "color": "Space Grey",
-              "price": null
+              "price": 4449
             },
             {
               "name": "2022 12.9-inch iPad Pro",
@@ -690,7 +690,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_bde06bf0-dd51-40c6-9e31-a6a8d135a064_1500x.jpg?v=1705418088",
               "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
               "color": "Silver",
-              "price": null
+              "price": 4449
             },
             {
               "name": "2022 11-inch iPad Pro",
@@ -698,7 +698,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_11_in_4th_Gen_Space_Gray_PDP_Image_Position-1a__SG_e8ab2608-99b9-4d1a-ae4b-26aef558bbbd_1500x.jpg?v=1705419181",
               "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
               "color": "Space Grey",
-              "price": null
+              "price": 4449
             },
             {
               "name": "2022 11-inch iPad Pro",
@@ -706,7 +706,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Cellular_11_in_4th_Gen_Silver_PDP_Image_5G_Position-1a__SG_b34e8f97-699d-4442-9be8-f7e51c1e65f5_1500x.jpg?v=1705417650",
               "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
               "color": "Silver",
-              "price": null
+              "price": 4449
             }
           ],
           "is_collection": true
@@ -720,7 +720,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241582_m_jpeg_1_dc5bdc30-9482-46c7-bcb1-69785e5f679f_1500x.jpg?v=1772476503",
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Starlight",
-              "price": null
+              "price": 3799
             },
             {
               "name": "13-inch iPad Air M4",
@@ -728,7 +728,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241572_m_jpeg_1_2a49183a-4026-4ce7-9a11-9f0b9e273590_1500x.jpg?v=1772476511",
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Space Grey",
-              "price": null
+              "price": 3799
             },
             {
               "name": "13-inch iPad Air M4",
@@ -736,7 +736,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241562_m_jpeg_1_2c360674-e4bb-48bc-944e-c37735f6e84e_1500x.jpg?v=1772476371",
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Purple",
-              "price": null
+              "price": 3799
             },
             {
               "name": "13-inch iPad Air M4",
@@ -744,7 +744,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241552_m_jpeg_1_1500x.jpg?v=1772476386",
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Blue",
-              "price": null
+              "price": 3799
             },
             {
               "name": "11-inch iPad Air M4",
@@ -752,7 +752,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241498_m_jpeg_1_0b3de2e3-4fe0-4230-a43d-4823514ffa5e_1500x.jpg?v=1772476458",
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Starlight",
-              "price": null
+              "price": 2899
             },
             {
               "name": "11-inch iPad Air M4",
@@ -760,7 +760,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241488_m_jpeg_1_1500x.jpg?v=1772476354",
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Space Grey",
-              "price": null
+              "price": 2899
             },
             {
               "name": "11-inch iPad Air M4",
@@ -768,7 +768,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241478_m_jpeg_1_d2269459-802f-482f-a1ed-f8460494700b_1500x.jpg?v=1772476509",
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Purple",
-              "price": null
+              "price": 2899
             },
             {
               "name": "11-inch iPad Air M4",
@@ -776,7 +776,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241468_m_jpeg_1_51bdf810-232e-4a18-9bc8-8481ab925e96_1500x.jpg?v=1772476409",
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Blue",
-              "price": null
+              "price": 2899
             },
             {
               "name": "11-inch iPad Air M3",
@@ -816,7 +816,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Space_Gray_PDP_Image_Position_1a__GBEN_7bcfdcf6-7e68-437b-aa1c-c41e49550b04_1500x.jpg?v=1716470499",
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Space Grey",
-              "price": null
+              "price": 4099
             },
             {
               "name": "11-inch iPad Air M2",
@@ -824,7 +824,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Blue_PDP_Image_Position_1a__GBEN_ca135b41-9aa0-4955-8b55-f2220035eb44_1500x.jpg?v=1716470545",
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Blue",
-              "price": null
+              "price": 4099
             },
             {
               "name": "11-inch iPad Air M2",
@@ -832,7 +832,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Purple_PDP_Image_Position_1a__GBEN_91562b56-459b-424b-ac3b-5e3d63d4acd6_1500x.jpg?v=1716470682",
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Purple",
-              "price": null
+              "price": 4099
             },
             {
               "name": "11-inch iPad Air M2",
@@ -840,7 +840,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_76ffac3c-d365-43a7-bed3-2262260163ad_1500x.jpg?v=1716470451",
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Starlight",
-              "price": null
+              "price": 4099
             }
           ],
           "is_collection": true
@@ -854,7 +854,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744976_1e07ef60-14c6-494c-ab40-6ac247f3f05e_1500x.jpg?v=1741310934",
               "group": "apl-ps-2025-ipad-a16",
               "color": "Blue",
-              "price": null
+              "price": 2049
             },
             {
               "name": "2025 iPad",
@@ -862,7 +862,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744984_1500x.jpg?v=1741310890",
               "group": "apl-ps-2025-ipad-a16",
               "color": "Pink",
-              "price": null
+              "price": 2049
             },
             {
               "name": "2025 iPad",
@@ -870,7 +870,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-16745000_40a0106a-ea08-4f31-bd52-100d788a202b_1500x.jpg?v=1741310905",
               "group": "apl-ps-2025-ipad-a16",
               "color": "Yellow",
-              "price": null
+              "price": 2049
             },
             {
               "name": "2025 iPad",
@@ -878,7 +878,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744992_1500x.jpg?v=1741310911",
               "group": "apl-ps-2025-ipad-a16",
               "color": "Silver",
-              "price": null
+              "price": 2049
             }
           ],
           "is_collection": true
@@ -908,7 +908,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009305",
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Purple",
-              "price": null
+              "price": 2699
             },
             {
               "name": "iPad mini A17 Pro",
@@ -916,7 +916,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009212",
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Starlight",
-              "price": null
+              "price": 2699
             },
             {
               "name": "iPad mini A17 Pro",
@@ -924,7 +924,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Blue_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009117",
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Blue",
-              "price": null
+              "price": 2699
             },
             {
               "name": "iPad mini A17 Pro",
@@ -932,7 +932,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Space_Gray_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009079",
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Space Gray",
-              "price": null
+              "price": 2699
             }
           ],
           "is_collection": true
@@ -962,7 +962,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21444156_m_jpeg_1_1500x.jpg?v=1788982754",
               "group": "apl-ps-iphone-duo",
               "color": "Star White",
-              "price": null
+              "price": 9499
             },
             {
               "name": "iPhone Duo",
@@ -970,7 +970,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21444165_m_jpeg_1_1500x.jpg?v=1788982803",
               "group": "apl-ps-iphone-duo",
               "color": "Night Sky",
-              "price": null
+              "price": 9499
             }
           ],
           "is_collection": true
@@ -984,7 +984,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Black_PDP_Image_Position_1_Black_Colour__MY-EN_1500x.jpg?v=1757462345",
               "group": "m_iphone-17",
               "color": "Black",
-              "price": null
+              "price": 4299
             },
             {
               "name": "iPhone 17",
@@ -992,7 +992,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_White_PDP_Image_Position_1_White_Colour__MY-EN_1500x.jpg?v=1757462299",
               "group": "m_iphone-17",
               "color": "White",
-              "price": null
+              "price": 4299
             },
             {
               "name": "iPhone 17",
@@ -1000,7 +1000,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Lavender_PDP_Image_Position_1_Lavender_Colour__MY-EN_1500x.jpg?v=1757462273",
               "group": "m_iphone-17",
               "color": "Lavender",
-              "price": null
+              "price": 4299
             },
             {
               "name": "iPhone 17",
@@ -1008,7 +1008,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Sage_PDP_Image_Position_1_Sage_Colour__MY-EN_3cce5f8c-45e6-49a5-98ca-247399dd7845_1500x.jpg?v=1757462177",
               "group": "m_iphone-17",
               "color": "Sage",
-              "price": null
+              "price": 4299
             },
             {
               "name": "iPhone 17",
@@ -1016,7 +1016,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Mist_Blue_PDP_Image_Position_1_Mist_Blue_Colour__MY-EN_1500x.jpg?v=1757462287",
               "group": "m_iphone-17",
               "color": "Mist Blue",
-              "price": null
+              "price": 4299
             }
           ],
           "is_collection": true
@@ -1030,7 +1030,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757459510",
               "group": "m_iphone-17-pro",
               "color": "Cosmic Orange",
-              "price": null
+              "price": 4899
             },
             {
               "name": "iPhone 17 Pro",
@@ -1038,7 +1038,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__MY-EN_90a24dbb-08e0-4f91-bd6c-e3da644f211c_1500x.jpg?v=1757459628",
               "group": "m_iphone-17-pro",
               "color": "Deep Blue",
-              "price": null
+              "price": 4899
             },
             {
               "name": "iPhone 17 Pro",
@@ -1046,7 +1046,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_1500x.jpg?v=1757458555",
               "group": "m_iphone-17-pro",
               "color": "Silver",
-              "price": null
+              "price": 4899
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1054,7 +1054,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757944834",
               "group": "m_iphone-17-pro-max",
               "color": "Cosmic Orange",
-              "price": null
+              "price": 5399
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1062,7 +1062,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__MY-EN_1500x.jpg?v=1774073599",
               "group": "m_iphone-17-pro-max",
               "color": "Deep Blue",
-              "price": null
+              "price": 5399
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1070,7 +1070,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_b5534b26-4abd-4236-8b09-0dbcef5e8c41_1500x.jpg?v=1757457871",
               "group": "m_iphone-17-pro-max",
               "color": "Silver",
-              "price": null
+              "price": 5399
             }
           ],
           "is_collection": true
@@ -1114,7 +1114,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN_1500x.jpg?v=1757461963",
               "group": "m_iphone-air",
               "color": "Cloud White",
-              "price": null
+              "price": 3699
             },
             {
               "name": "iPhone Air",
@@ -1122,7 +1122,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Light_Gold_PDP_Image_Position_1_Light_Gold_Colour__MY-EN_1500x.jpg?v=1757462218",
               "group": "m_iphone-air",
               "color": "Light Gold",
-              "price": null
+              "price": 3699
             },
             {
               "name": "iPhone Air",
@@ -1130,7 +1130,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN_1500x.jpg?v=1757462492",
               "group": "m_iphone-air",
               "color": "Sky Blue",
-              "price": null
+              "price": 3699
             },
             {
               "name": "iPhone Air",
@@ -1138,7 +1138,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1_1500x.jpg?v=1757461747",
               "group": "m_iphone-air",
               "color": "Space Black",
-              "price": null
+              "price": 3699
             }
           ],
           "is_collection": true
@@ -1152,7 +1152,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Ultramarine_PDP_Image_Position_1a_Ultramarine_Colour__MY-EN_f279a9d3-4833-46df-aeec-047a7811ae4a_1500x.jpg?v=1725954922",
               "group": "apl-ps-iphone-16",
               "color": "Ultramarine",
-              "price": null
+              "price": 3799
             },
             {
               "name": "iPhone 16",
@@ -1160,7 +1160,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Teal_PDP_Image_Position_1a_Teal_Colour__MY-EN_1500x.jpg?v=1725955293",
               "group": "apl-ps-iphone-16",
               "color": "Teal",
-              "price": null
+              "price": 3799
             },
             {
               "name": "iPhone 16",
@@ -1168,7 +1168,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1a_Pink_Colour__MY-EN_1500x.jpg?v=1725954714",
               "group": "apl-ps-iphone-16",
               "color": "Pink",
-              "price": null
+              "price": 3799
             },
             {
               "name": "iPhone 16",
@@ -1176,7 +1176,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_White_PDP_Image_Position_1a_White_Colour__MY-EN_1500x.jpg?v=1725954365",
               "group": "apl-ps-iphone-16",
               "color": "White",
-              "price": null
+              "price": 3799
             },
             {
               "name": "iPhone 16",
@@ -1184,7 +1184,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6_1500x.jpg?v=1725953831",
               "group": "apl-ps-iphone-16",
               "color": "Black",
-              "price": null
+              "price": 3799
             },
             {
               "name": "iPhone 16 Plus",
@@ -1230,7 +1230,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25_1500x.jpg?v=1705481348",
               "group": "apl-ps-iphone-15-pro-max",
               "color": "Blue Titanium",
-              "price": null
+              "price": 7499
             }
           ],
           "is_collection": true
@@ -1244,7 +1244,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN_411a5b11-e015-40c9-a8ea-72bfea91a4c1_1500x.jpg?v=1705480793",
               "group": "apl-ps-iphone-15",
               "color": "Pink",
-              "price": null
+              "price": 3199
             },
             {
               "name": "iPhone 15",
@@ -1252,7 +1252,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_1e72ee66-26eb-4f82-8bb3-de765f0f0a94_1500x.jpg?v=1705480744",
               "group": "apl-ps-iphone-15",
               "color": "Blue",
-              "price": null
+              "price": 3199
             },
             {
               "name": "iPhone 15",
@@ -1260,7 +1260,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd_1500x.jpg?v=1705480739",
               "group": "apl-ps-iphone-15",
               "color": "Black",
-              "price": null
+              "price": 3199
             },
             {
               "name": "iPhone 15 Plus",
@@ -1268,7 +1268,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Pink_PDP_Image_Position-1__GBEN_c9b8bd54-93bb-45cf-b69e-796363df8cbc_1500x.jpg?v=1705481016",
               "group": "apl-ps-iphone-15-plus",
               "color": "Pink",
-              "price": null
+              "price": 3999
             },
             {
               "name": "iPhone 15 Plus",
@@ -1276,7 +1276,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Yellow_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705481049",
               "group": "apl-ps-iphone-15-plus",
               "color": "Yellow",
-              "price": null
+              "price": 3999
             },
             {
               "name": "iPhone 15 Plus",
@@ -1284,7 +1284,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Green_PDP_Image_Position-1__GBEN_90b25623-074f-4e98-9a63-92ce2d872a98_1500x.jpg?v=1705480976",
               "group": "apl-ps-iphone-15-plus",
               "color": "Green",
-              "price": null
+              "price": 3999
             },
             {
               "name": "iPhone 15 Plus",
@@ -1292,7 +1292,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN_57319a66-1f86-4903-bc25-45a9807bdbed_1500x.jpg?v=1705480959",
               "group": "apl-ps-iphone-15-plus",
               "color": "Blue",
-              "price": null
+              "price": 3999
             },
             {
               "name": "iPhone 15 Plus",
@@ -1300,7 +1300,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Black_PDP_Image_Position-1__GBEN_8a046e60-6e47-45ff-8c07-3a2d823e91be_1500x.jpg?v=1705480965",
               "group": "apl-ps-iphone-15-plus",
               "color": "Black",
-              "price": null
+              "price": 3999
             }
           ],
           "is_collection": true
@@ -1325,7 +1325,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469919_m_jpeg_1_1500x.jpg?v=1788983248",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Dark Bronze",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1333,7 +1333,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470075_m_jpeg_1_1500x.jpg?v=1788982536",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Light Gold",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1341,7 +1341,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469841_m_jpeg_1_1500x.jpg?v=1788983386",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Black",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1349,7 +1349,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469859_m_jpeg_1_1500x.jpg?v=1788982752",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Space Grey",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1357,7 +1357,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470095_m_jpeg_1_1500x.jpg?v=1788982497",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Pearl White",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1365,7 +1365,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469976_m_jpeg_1_1500x.jpg?v=1788982605",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Night Blue",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1373,7 +1373,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470064_m_jpeg_1_1500x.jpg?v=1788982711",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Natural",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1381,7 +1381,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470086_m_jpeg_1_1500x.jpg?v=1788982635",
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Radiant Gold",
-              "price": null
+              "price": 1499
             },
             {
               "name": "Apple Watch Series 12 Milanese Loop",
@@ -1521,7 +1521,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_Pink_Aluminum_Light_Pink_Sport_Loop_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477215",
               "group": "apl-ps-apple-watch-series-9-sport-loop",
               "color": "Pink",
-              "price": null
+              "price": 1299
             }
           ],
           "is_collection": true
@@ -1535,7 +1535,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21457240_m_jpeg_1_3d7738b3-5fe4-4002-a87f-e4e22393b470_1500x.jpg?v=1788983945",
               "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
               "color": "Midnight",
-              "price": null
+              "price": 899
             },
             {
               "name": "2026 Apple Watch SE Sport Band",
@@ -1543,7 +1543,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21457272_m_jpeg_1_1500x.jpg?v=1788983742",
               "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
               "color": "Starlight",
-              "price": null
+              "price": 899
             },
             {
               "name": "2025 Apple Watch SE Sport Band",
@@ -1551,7 +1551,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18080311_m_jpeg_1_1500x.jpg?v=1757470537",
               "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
               "color": "Midnight",
-              "price": null
+              "price": 899
             },
             {
               "name": "2025 Apple Watch SE Sport Band",
@@ -1559,7 +1559,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-18080319_m_jpeg_1_1500x.jpg?v=1757470565",
               "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
               "color": "Starlight",
-              "price": null
+              "price": 899
             }
           ],
           "is_collection": true
@@ -1597,7 +1597,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_SE_LTE_40mm_Silver_Aluminum_Storm_Blue_Sport_Band_PDP_Image_2023_Position-1__GBEN_2bbf07d4-08e0-4c16-b596-8179ce8d5f41_1500x.jpg?v=1705438325",
               "group": "apl-ps-2023-apple-watch-se-sport-band-2nd-generation",
               "color": "Silver",
-              "price": null
+              "price": 849
             }
           ],
           "is_collection": true
@@ -1622,7 +1622,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/AirPods_Pro_3_Sep25_PDP_Image_Position_1__SEA-EN_1500x.jpg?v=1758018794",
               "group": "machines-airpods-pro-3",
               "color": null,
-              "price": null
+              "price": 799
             }
           ],
           "is_collection": true
@@ -1641,7 +1641,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/IMG-21439904_m_jpeg_1_1500x.jpg?v=1788984111",
               "group": "apl-ps-airpods-5",
               "color": "AirPods 5",
-              "price": null
+              "price": 599
             },
             {
               "name": "AirPods 4",
@@ -1649,7 +1649,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371_1500x.jpg?v=1726225305",
               "group": "apl-ps-airpods-4",
               "color": null,
-              "price": null
+              "price": 509
             },
             {
               "name": "AirPods 4 with Active Noise Cancellation",
@@ -1657,7 +1657,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a_1500x.jpg?v=1726225340",
               "group": "apl-ps-airpods-4-with-active-noise-cancellation",
               "color": null,
-              "price": null
+              "price": 649
             },
             {
               "name": "AirPods (3rd generation) with MagSafe Charging Case",
@@ -1687,7 +1687,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/Powerbeats_Pro_2_-_Electric_Orange_-_1_1500x.jpg?v=1739843311",
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Electric Orange",
-              "price": null
+              "price": 1049
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1695,7 +1695,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/Powerbeats_Pro_2_-_Hyper_Purple_-_1_1500x.jpg?v=1739843997",
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Hyper Purple",
-              "price": null
+              "price": 1049
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1703,7 +1703,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/PowerbeatsPro2-QuickSand-1_1500x.jpg?v=1739844270",
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Quick Sand",
-              "price": null
+              "price": 1049
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1711,7 +1711,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/PowerbeatsPro2-JetBlack-1_1500x.jpg?v=1739844422",
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Jet Black",
-              "price": null
+              "price": 1049
             },
             {
               "name": "Powerbeats Pro",
@@ -1719,7 +1719,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MY5D2_1500x.png?v=1705409683",
               "group": "apl-ps-powerbeats-pro",
               "color": "Ivory",
-              "price": null
+              "price": 1049
             },
             {
               "name": "Beats Fit Pro",
@@ -1727,7 +1727,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MK2J3_1500x.png?v=1705409991",
               "group": "apl-ps-beats-fit-pro",
               "color": "Sage Grey",
-              "price": null
+              "price": 849
             },
             {
               "name": "Beats Fit Pro",
@@ -1735,7 +1735,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MK2H3_1500x.png?v=1705410027",
               "group": "apl-ps-beats-fit-pro",
               "color": "Stone Purple",
-              "price": null
+              "price": 849
             },
             {
               "name": "Beats Fit Pro",
@@ -1743,7 +1743,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MK2G3_1500x.png?v=1705410076",
               "group": "apl-ps-beats-fit-pro",
               "color": "White",
-              "price": null
+              "price": 849
             },
             {
               "name": "Beats Fit Pro",
@@ -1751,7 +1751,7 @@
               "image": "https://www.machines.com.my/cdn/shop/products/MK2F3_1500x.png?v=1705410115",
               "group": "apl-ps-beats-fit-pro",
               "color": "Black",
-              "price": null
+              "price": 849
             },
             {
               "name": "Beats Solo Buds",
@@ -1759,7 +1759,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-BLACK-RGB-Angle01_v062_1500x.jpg?v=1719823618",
               "group": "apl_ps_beats-solo-buds",
               "color": "Matt Black",
-              "price": null
+              "price": 349
             },
             {
               "name": "Beats Solo Buds",
@@ -1767,7 +1767,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-GINKO-RGB-Angle01_v062_1500x.jpg?v=1719823764",
               "group": "apl_ps_beats-solo-buds",
               "color": "Storm Grey",
-              "price": null
+              "price": 349
             },
             {
               "name": "Beats Solo Buds",
@@ -1775,7 +1775,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-IRIS-RGB-Angle01_v074_1500x.jpg?v=1719823540",
               "group": "apl_ps_beats-solo-buds",
               "color": "Arctic Purple",
-              "price": null
+              "price": 349
             },
             {
               "name": "Beats Solo Buds",
@@ -1783,7 +1783,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-RED-RGB-Angle01_v064_1500x.jpg?v=1719823902",
               "group": "apl_ps_beats-solo-buds",
               "color": "Transparent Red",
-              "price": null
+              "price": 349
             },
             {
               "name": "Beats Solo 4",
@@ -1791,7 +1791,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0_1500x.jpg?v=1720681247",
               "group": "apl_ps_beats-solo_4",
               "color": "Matt Black",
-              "price": null
+              "price": 899
             },
             {
               "name": "Beats Solo 4",
@@ -1799,7 +1799,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MUW43_1500x.jpg?v=1720681751",
               "group": "apl_ps_beats-solo_4",
               "color": "Slate Blue",
-              "price": null
+              "price": 899
             },
             {
               "name": "Beats Solo 4",
@@ -1807,7 +1807,7 @@
               "image": "https://www.machines.com.my/cdn/shop/files/MUW33_1500x.jpg?v=1720681837",
               "group": "apl_ps_beats-solo_4",
               "color": "Cloud Pink",
-              "price": null
+              "price": 899
             }
           ],
           "is_collection": true

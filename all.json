@@ -1,3 +1,14 @@
+
+{
+  "categories": [
+    {
+      "id": "mac",
+      "url_kategori": "https://www.machines.com.my/pages/mac"
+    },
+    {
+      "id": "ipad",
+      "url_kategori": "https://www.machines.com.my/pages/ipad"
+    },
 {
   "kategori": "iphone",
   "url_kategori": "https://www.machines.com.my/pages/iphone",
@@ -12,5 +23,19 @@
     "https://www.machines.com.my/collections/iphone-15-pro",
     "https://www.machines.com.my/collections/iphone-15",
     "https://www.machines.com.my/collections/iphone-accessories"
+  ]
+},
+    {
+      "id": "apple-watch",
+      "url_kategori": "https://www.machines.com.my/pages/apple-watch"
+    },
+    {
+      "id": "music",
+      "url_kategori": "https://www.machines.com.my/pages/music"
+    },
+    {
+      "id": "apple-accessories",
+      "url_kategori": "https://www.machines.com.my/pages/apple-accessories"
+    }
   ]
 }

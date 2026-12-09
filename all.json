@@ -3,7 +3,7 @@
     {
       "kategori_id": "mac",
       "url_kategori": "https://www.machines.com.my/pages/mac",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/collections/imac",
           "products": [],
@@ -49,7 +49,7 @@
     {
       "kategori_id": "ipad",
       "url_kategori": "https://www.machines.com.my/pages/ipad",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/collections/ipad-pro",
           "products": [],
@@ -80,7 +80,7 @@
     {
       "kategori_id": "iphone",
       "url_kategori": "https://www.machines.com.my/pages/iphone",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
           "products": [],
@@ -136,7 +136,7 @@
     {
       "kategori_id": "applewatch",
       "url_kategori": "https://www.machines.com.my/pages/apple-watch",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-12",
           "products": [],
@@ -172,7 +172,7 @@
     {
       "kategori_id": "music",
       "url_kategori": "https://www.machines.com.my/pages/music",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/collections/airpods-pro-3",
           "products": [],
@@ -203,7 +203,7 @@
     {
       "kategori_id": "appleaccessories",
       "url_kategori": "https://www.machines.com.my/pages/apple-accessories",
-      "collection_url": [
+      "collection": [
         {
           "url": "https://www.machines.com.my/collections/mac-accessories",
           "products": [],

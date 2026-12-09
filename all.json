@@ -3,12 +3,27 @@
     {
       "kategori_id": "mac",
       "url_kategori": "https://www.machines.com.my/pages/mac",
-      "collection_url": []
+      "collection_url": [
+        "https://www.machines.com.my/collections/imac",
+        "https://www.machines.com.my/collections/macbook-pro",
+        "https://www.machines.com.my/collections/mac-studio",
+        "https://www.machines.com.my/collections/mac-mini",
+        "https://www.machines.com.my/collections/macbook-neo",
+        "https://www.machines.com.my/collections/macbook-air",
+        "https://www.machines.com.my/collections/studio-display",
+        "https://www.machines.com.my/collections/mac-accessories"
+      ]
     },
     {
       "kategori_id": "ipad",
       "url_kategori": "https://www.machines.com.my/pages/ipad",
-      "collection_url": []
+      "collection_url": [
+        "https://www.machines.com.my/collections/ipad-pro",
+        "https://www.machines.com.my/collections/ipad-air",
+        "https://www.machines.com.my/collections/ipad",
+        "https://www.machines.com.my/collections/ipad-mini",
+        "https://www.machines.com.my/collections/ipad-accessories-1"
+      ]
     },
     {
       "kategori_id": "iphone",
@@ -29,17 +44,38 @@
     {
       "kategori_id": "applewatch",
       "url_kategori": "https://www.machines.com.my/pages/apple-watch",
-      "collection_url": []
+      "collection_url": [
+        "https://www.machines.com.my/collections/apple-watch-series-12",
+        "https://www.machines.com.my/collections/apple-watch-series-11",
+        "https://www.machines.com.my/collections/apple-watch-series-9",
+        "https://www.machines.com.my/collections/apple-watch-se",
+        "https://www.machines.com.my/collections/apple-watch-se-2nd-gen",
+        "https://www.machines.com.my/collections/apple-watch-accessories"
+      ]
     },
     {
       "kategori_id": "music",
       "url_kategori": "https://www.machines.com.my/pages/music",
-      "collection_url": []
+      "collection_url": [
+        "https://www.machines.com.my/collections/airpods-pro-3",
+        "https://www.machines.com.my/products/airpods-max-sky-blue",
+        "https://www.machines.com.my/collections/airpods",
+        "https://www.machines.com.my/collections/beats",
+        "https://www.machines.com.my/collections/music-accessories"
+      ]
     },
     {
       "kategori_id": "appleaccessories",
       "url_kategori": "https://www.machines.com.my/pages/apple-accessories",
-      "collection_url": []
+      "collection_url": [
+        "https://www.machines.com.my/collections/mac-accessories",
+        "https://www.machines.com.my/collections/ipad-accessories-1",
+        "https://www.machines.com.my/collections/iphone-accessories",
+        "https://www.machines.com.my/collections/apple-watch-accessories",
+        "https://www.machines.com.my/collections/music-accessories",
+        "https://www.machines.com.my/collections/apple-tv-accessories",
+        "https://www.machines.com.my/collections/airtag-accessories"
+      ]
     }
   ]
 }

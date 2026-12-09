@@ -289,42 +289,105 @@
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-duo",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone Duo",
+              "url": "https://www.machines.com.my/products/iphone-duo-mk2d4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21444156_m_jpeg_1_1500x.jpg?v=1788982754"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-17",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 17",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_White_PDP_Image_Position_1_White_Colour__MY-EN_79858ae0-c0f7-4d45-818e-05ae77665264_1500x.jpg?v=1757462416"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-17-pro",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 17 Pro",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_1500x.jpg?v=1757458555"
+            },
+            {
+              "name": "iPhone 17 Pro Max",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757944834"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone17e",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 17e",
+              "url": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19242463_m_jpeg_1_1500x.jpg?v=1772476422"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-air",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone Air",
+              "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1_1500x.jpg?v=1757461747"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-16",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 16",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6_1500x.jpg?v=1725953831"
+            },
+            {
+              "name": "iPhone 16 Plus",
+              "url": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Plus_Pink_PDP_Image_Position_1a_Pink_Colour__MY-EN_1500x.jpg?v=1725957584"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-15-pro",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 15 Pro Max",
+              "url": "https://www.machines.com.my/products/iphone-15-pro-mu7k3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25_1500x.jpg?v=1705481348"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-15",
-          "products": [],
+          "products": [
+            {
+              "name": "iPhone 15",
+              "url": "https://www.machines.com.my/products/iphone-15-mtp13zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN_411a5b11-e015-40c9-a8ea-72bfea91a4c1_1500x.jpg?v=1705480793"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Pink_PDP_Image_Position-1__GBEN_ad28a764-8c27-49ca-8168-3e6098665df9_1500x.jpg?v=1705480950"
+            }
+          ],
           "is_collection": true
         },
         {

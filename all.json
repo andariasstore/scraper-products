@@ -1,41 +1,45 @@
-
 {
   "categories": [
     {
-      "id": "mac",
-      "url_kategori": "https://www.machines.com.my/pages/mac"
+      "kategori_id": "mac",
+      "url_kategori": "https://www.machines.com.my/pages/mac",
+      "collection_url": []
     },
     {
-      "id": "ipad",
-      "url_kategori": "https://www.machines.com.my/pages/ipad"
-    },
-{
-  "kategori": "iphone",
-  "url_kategori": "https://www.machines.com.my/pages/iphone",
-  "collection_url": [
-    "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
-    "https://www.machines.com.my/collections/iphone-duo",
-    "https://www.machines.com.my/collections/iphone-17",
-    "https://www.machines.com.my/collections/iphone-17-pro",
-    "https://www.machines.com.my/collections/iphone17e",
-    "https://www.machines.com.my/collections/iphone-air",
-    "https://www.machines.com.my/collections/iphone-16",
-    "https://www.machines.com.my/collections/iphone-15-pro",
-    "https://www.machines.com.my/collections/iphone-15",
-    "https://www.machines.com.my/collections/iphone-accessories"
-  ]
-},
-    {
-      "id": "apple-watch",
-      "url_kategori": "https://www.machines.com.my/pages/apple-watch"
+      "kategori_id": "ipad",
+      "url_kategori": "https://www.machines.com.my/pages/ipad",
+      "collection_url": []
     },
     {
-      "id": "music",
-      "url_kategori": "https://www.machines.com.my/pages/music"
+      "kategori_id": "iphone",
+      "url_kategori": "https://www.machines.com.my/pages/iphone",
+      "collection_url": [
+        "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
+        "https://www.machines.com.my/collections/iphone-duo",
+        "https://www.machines.com.my/collections/iphone-17",
+        "https://www.machines.com.my/collections/iphone-17-pro",
+        "https://www.machines.com.my/collections/iphone17e",
+        "https://www.machines.com.my/collections/iphone-air",
+        "https://www.machines.com.my/collections/iphone-16",
+        "https://www.machines.com.my/collections/iphone-15-pro",
+        "https://www.machines.com.my/collections/iphone-15",
+        "https://www.machines.com.my/collections/iphone-accessories"
+      ]
     },
     {
-      "id": "apple-accessories",
-      "url_kategori": "https://www.machines.com.my/pages/apple-accessories"
+      "kategori_id": "applewatch",
+      "url_kategori": "https://www.machines.com.my/pages/apple-watch",
+      "collection_url": []
+    },
+    {
+      "kategori_id": "music",
+      "url_kategori": "https://www.machines.com.my/pages/music",
+      "collection_url": []
+    },
+    {
+      "kategori_id": "appleaccessories",
+      "url_kategori": "https://www.machines.com.my/pages/apple-accessories",
+      "collection_url": []
     }
   ]
 }

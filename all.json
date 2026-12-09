@@ -6,27 +6,137 @@
       "collection": [
         {
           "url": "https://www.machines.com.my/collections/imac",
-          "products": [],
+          "products": [
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335433_m_jpeg_1_1500x.jpg?v=1793107541"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Silver_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312591"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_2-ports_Green_PDP_Image_Position_1__global_1500x.jpg?v=1705411038"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-pro",
-          "products": [],
+          "products": [
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335075_m_jpeg_1_1500x.jpg?v=1793208471"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335059_m_jpeg_1_1500x.jpg?v=1793208444"
+            },
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335047_m_jpeg_1_1500x.jpg?v=1793208535"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335029_m_jpeg_1_1500x.jpg?v=1793208477"
+            },
+            {
+              "name": "14-inch MacBook Pro M6",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335685_m_jpeg_1_1500x.jpg?v=1793107452"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Pro",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-pro-mgea4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250391_m_jpeg_1_b81b4769-3736-4cc8-8abb-83ab4f41efbe_1500x.jpg?v=1772558440"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Max",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mged4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250373_m_jpeg_1_bb4e1ff4-13d2-46ef-af25-433d901ea1a5_1500x.jpg?v=1772558401"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Pro",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mgdn4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250346_m_jpeg_1_1500x.jpg?v=1772558374"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Max",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-max-mgdq4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250337_m_jpeg_1_1500x.jpg?v=1772558335"
+            },
+            {
+              "name": "14-inch MacBook Pro M5",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-mde44zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18277027_m_jpeg_1_80d92644-d257-4eb7-8d89-200258dd3837_1500x.jpg?v=1760537593"
+            },
+            {
+              "name": "14-inch MacBook Pro M3",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705410428"
+            },
+            {
+              "name": "16-inch MacBook Pro M3 Pro",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_16_in_M3_Pro_Max_Silver_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705411478"
+            },
+            {
+              "name": "14-inch MacBook Pro M3 Pro",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-pro-mrx33zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_11e21d72-6b0f-4354-bc87-03bf0b214932_1500x.jpg?v=1705411445"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/mac-studio",
-          "products": [],
+          "products": [
+            {
+              "name": "Mac Studio (2026)",
+              "url": "https://www.machines.com.my/products/mac-studio-mhl64zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/Mac_studio_m5max_a_1500x.webp?v=1787726845"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/mac-mini",
-          "products": [],
+          "products": [
+            {
+              "name": "Mac mini M5 Pro",
+              "url": "https://www.machines.com.my/products/mac-mini-m5-pro-mhqn4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/MAC_mini_M5_pro_1500x.webp?v=1787896175"
+            },
+            {
+              "name": "Mac mini M6",
+              "url": "https://www.machines.com.my/products/mac-mini-m6-mhqk4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/MAC_mini_M6_1500x.webp?v=1787895966"
+            },
+            {
+              "name": "Mac mini M4",
+              "url": "https://www.machines.com.my/products/mac-mini-m4-mu9d3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/Mac_mini_with_M4_Silver_PDP_Image_Position_1__WWEN_1f5ff779-bfbc-4a3b-835b-664d88149bee_1500x.jpg?v=1730310430"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-neo",
-          "products": [],
+          "products": [
+            {
+              "name": "13-inch MacBook Neo",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298204_m_jpeg_1_1500x.jpg?v=1772637556"
+            }
+          ],
           "is_collection": true
         },
         {

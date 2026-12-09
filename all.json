@@ -141,12 +141,44 @@
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-air",
-          "products": [],
+          "products": [
+            {
+              "name": "15-inch MacBook Air M5",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08_1500x.jpg?v=1772558419"
+            },
+            {
+              "name": "13-inch MacBook Air M5",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250110_m_jpeg_1_1500x.jpg?v=1772558312"
+            },
+            {
+              "name": "15-inch MacBook Air M3",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Silver_PDP_Image_Position_1__GBEN_516aa240-9bb7-462a-8842-c3a0bf5ef771_1500x.jpg?v=1709592644"
+            },
+            {
+              "name": "15-inch MacBook Air M2",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mqku3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Air_15-in_M2_Space_Gray_PDP_Image_Position_1__global_1500x.jpg?v=1705597679"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/studio-display",
-          "products": [],
+          "products": [
+            {
+              "name": "Studio Display",
+              "url": "https://www.machines.com.my/products/studio-display-standard-glass-tilt-adjustable-stand-mfey4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270972_m_jpeg_1_dc8abc4b-2aaf-40a9-b40a-6846a4acfdb7_1500x.jpg?v=1772558421"
+            },
+            {
+              "name": "Studio Display XDR",
+              "url": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-tilt-and-height-adjustable-stand-mfel4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec_1500x.jpg?v=1772558336"
+            }
+          ],
           "is_collection": true
         },
         {
@@ -162,22 +194,81 @@
       "collection": [
         {
           "url": "https://www.machines.com.my/collections/ipad-pro",
-          "products": [],
+          "products": [
+            {
+              "name": "11-inch iPad Pro M5",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-mdwk4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291492_m_jpeg_1_1500x.jpg?v=1760537573"
+            },
+            {
+              "name": "13-inch iPad Pro M5",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyj4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291528_m_jpeg_1_4b33b1ce-2acd-4812-87e2-2f82299ffb7e_1500x.jpg?v=1760537610"
+            },
+            {
+              "name": "2022 12.9-inch iPad Pro",
+              "url": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxq3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_bde06bf0-dd51-40c6-9e31-a6a8d135a064_1500x.jpg?v=1705418088"
+            },
+            {
+              "name": "2022 11-inch iPad Pro",
+              "url": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnxh3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_11_in_4th_Gen_Space_Gray_PDP_Image_Position-1a__SG_e8ab2608-99b9-4d1a-ae4b-26aef558bbbd_1500x.jpg?v=1705419181"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-air",
-          "products": [],
+          "products": [
+            {
+              "name": "13-inch iPad Air M4",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241572_m_jpeg_1_2a49183a-4026-4ce7-9a11-9f0b9e273590_1500x.jpg?v=1772476511"
+            },
+            {
+              "name": "11-inch iPad Air M4",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241468_m_jpeg_1_51bdf810-232e-4a18-9bc8-8481ab925e96_1500x.jpg?v=1772476409"
+            },
+            {
+              "name": "11-inch iPad Air M3",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16746039_aa13e233-d87e-4524-a056-2a08f482ea24_1500x.jpg?v=1741311275"
+            },
+            {
+              "name": "11-inch iPad Air M2",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Space_Gray_PDP_Image_Position_1a__GBEN_7bcfdcf6-7e68-437b-aa1c-c41e49550b04_1500x.jpg?v=1716470499"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad",
-          "products": [],
+          "products": [
+            {
+              "name": "2025 iPad",
+              "url": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744984_1500x.jpg?v=1741310890"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-mini",
-          "products": [],
+          "products": [
+            {
+              "name": "iPad mini A20 Pro",
+              "url": "https://www.machines.com.my/products/ipad-mini-a20-pro-mj6f4zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22320882_m_jpeg_1_5a1911db-a02e-41ba-915c-7020095033e3_1500x.jpg?v=1793020843"
+            },
+            {
+              "name": "iPad mini A17 Pro",
+              "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Space_Gray_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009079"
+            }
+          ],
           "is_collection": true
         },
         {

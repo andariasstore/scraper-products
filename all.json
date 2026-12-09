@@ -403,27 +403,82 @@
       "collection": [
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-12",
-          "products": [],
+          "products": [
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469841_m_jpeg_1_1500x.jpg?v=1788983386"
+            },
+            {
+              "name": "Apple Watch Series 12 Milanese Loop",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469887_m_jpeg_1_1500x.jpg?v=1788982446"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-11",
-          "products": [],
+          "products": [
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079843_m_jpeg_1_1500x.jpg?v=1757470528"
+            },
+            {
+              "name": "Apple Watch Series 11 Milanese Loop",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079875_m_jpeg_1_1500x.jpg?v=1757470597"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-9",
-          "products": [],
+          "products": [
+            {
+              "name": "Apple Watch Series 9 Sport Band",
+              "url": "https://www.machines.com.my/products/apple-watch-series-9-sport-band-mrye3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_Pink_Aluminum_Light_Pink_Sport_Band_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477169"
+            },
+            {
+              "name": "Apple Watch Series 9 Sport Loop",
+              "url": "https://www.machines.com.my/products/apple-watch-series-9-sport-loop-mrmm3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_Pink_Aluminum_Light_Pink_Sport_Loop_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477215"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-se",
-          "products": [],
+          "products": [
+            {
+              "name": "2026 Apple Watch SE Sport Band",
+              "url": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjkr4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21457272_m_jpeg_1_1500x.jpg?v=1788983742"
+            },
+            {
+              "name": "2025 Apple Watch SE Sport Band",
+              "url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18080311_m_jpeg_1_1500x.jpg?v=1757470537"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-se-2nd-gen",
-          "products": [],
+          "products": [
+            {
+              "name": "2024 Apple Watch SE Sport Band",
+              "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_ce2a02f3-7181-4306-bcdc-9176eae5947a_1500x.jpg?v=1726226582"
+            },
+            {
+              "name": "2023 Apple Watch SE Sport Band",
+              "url": "https://www.machines.com.my/products/2023-apple-watch-se-sport-band-2nd-generation-mrgm3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_SE_LTE_40mm_Silver_Aluminum_Storm_Blue_Sport_Band_PDP_Image_2023_Position-1__GBEN_2bbf07d4-08e0-4c16-b596-8179ce8d5f41_1500x.jpg?v=1705438325"
+            }
+          ],
           "is_collection": true
         },
         {
@@ -439,7 +494,13 @@
       "collection": [
         {
           "url": "https://www.machines.com.my/collections/airpods-pro-3",
-          "products": [],
+          "products": [
+            {
+              "name": "AirPods Pro 3",
+              "url": "https://www.machines.com.my/products/airpods-pro-3-mfhp4za-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_Pro_3_Sep25_PDP_Image_Position_1__SEA-EN_1500x.jpg?v=1758018794"
+            }
+          ],
           "is_collection": true
         },
         {

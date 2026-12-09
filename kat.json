@@ -9,7 +9,67 @@
         "collection": [
           {
             "card": {
-              "name": "MacBook Pro"
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M6"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M3"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M3 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M3 Pro"
             }
           }
         ]
@@ -19,7 +79,17 @@
         "collection": [
           {
             "card": {
-              "name": "iMac"
+              "name": "24-inch iMac with Retina 4.5K display M6"
+            }
+          },
+          {
+            "card": {
+              "name": "24-inch iMac with Retina 4.5K display M4"
+            }
+          },
+          {
+            "card": {
+              "name": "24-inch iMac with Retina 4.5K display M3"
             }
           }
         ]
@@ -29,7 +99,67 @@
         "collection": [
           {
             "card": {
-              "name": "MacBook Pro"
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M6"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5 Max"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M5"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M3"
+            }
+          },
+          {
+            "card": {
+              "name": "16-inch MacBook Pro M3 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "14-inch MacBook Pro M3 Pro"
             }
           }
         ]
@@ -39,7 +169,7 @@
         "collection": [
           {
             "card": {
-              "name": "Mac Studio"
+              "name": "Mac Studio (2026)"
             }
           }
         ]
@@ -49,7 +179,17 @@
         "collection": [
           {
             "card": {
-              "name": "Mac mini"
+              "name": "Mac mini M5 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "Mac mini M6"
+            }
+          },
+          {
+            "card": {
+              "name": "Mac mini M4"
             }
           }
         ]
@@ -59,7 +199,7 @@
         "collection": [
           {
             "card": {
-              "name": "MacBook Neo"
+              "name": "13-inch MacBook Neo"
             }
           }
         ]
@@ -69,7 +209,22 @@
         "collection": [
           {
             "card": {
-              "name": "MacBook Air"
+              "name": "15-inch MacBook Air M5"
+            }
+          },
+          {
+            "card": {
+              "name": "13-inch MacBook Air M5"
+            }
+          },
+          {
+            "card": {
+              "name": "15-inch MacBook Air M3"
+            }
+          },
+          {
+            "card": {
+              "name": "15-inch MacBook Air M2"
             }
           }
         ]
@@ -81,18 +236,17 @@
             "card": {
               "name": "Studio Display"
             }
+          },
+          {
+            "card": {
+              "name": "Studio Display XDR"
+            }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/collections/mac-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Mac Accessories"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   },
@@ -108,6 +262,11 @@
             "card": {
               "name": "iPad mini A20 Pro"
             }
+          },
+          {
+            "card": {
+              "name": "iPad mini A17 Pro"
+            }
           }
         ]
       },
@@ -116,7 +275,22 @@
         "collection": [
           {
             "card": {
-              "name": "iPad Pro"
+              "name": "11-inch iPad Pro M5"
+            }
+          },
+          {
+            "card": {
+              "name": "13-inch iPad Pro M5"
+            }
+          },
+          {
+            "card": {
+              "name": "2022 12.9-inch iPad Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "2022 11-inch iPad Pro"
             }
           }
         ]
@@ -126,7 +300,22 @@
         "collection": [
           {
             "card": {
-              "name": "iPad Air"
+              "name": "13-inch iPad Air M4"
+            }
+          },
+          {
+            "card": {
+              "name": "11-inch iPad Air M4"
+            }
+          },
+          {
+            "card": {
+              "name": "11-inch iPad Air M3"
+            }
+          },
+          {
+            "card": {
+              "name": "11-inch iPad Air M2"
             }
           }
         ]
@@ -136,7 +325,7 @@
         "collection": [
           {
             "card": {
-              "name": "iPad"
+              "name": "2025 iPad"
             }
           }
         ]
@@ -146,20 +335,19 @@
         "collection": [
           {
             "card": {
-              "name": "iPad mini"
+              "name": "iPad mini A20 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "iPad mini A17 Pro"
             }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/collections/ipad-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "iPad Accessories"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   },
@@ -180,13 +368,7 @@
       },
       {
         "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
-        "collection": [
-          {
-            "card": {
-              "name": "iPhone 18 Pro"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/iphone-duo",
@@ -214,6 +396,11 @@
           {
             "card": {
               "name": "iPhone 17 Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "iPhone 17 Pro Max"
             }
           }
         ]
@@ -245,6 +432,11 @@
             "card": {
               "name": "iPhone 16"
             }
+          },
+          {
+            "card": {
+              "name": "iPhone 16 Plus"
+            }
           }
         ]
       },
@@ -253,7 +445,7 @@
         "collection": [
           {
             "card": {
-              "name": "iPhone 15 Pro"
+              "name": "iPhone 15 Pro Max"
             }
           }
         ]
@@ -265,18 +457,17 @@
             "card": {
               "name": "iPhone 15"
             }
+          },
+          {
+            "card": {
+              "name": "iPhone 15 Plus"
+            }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/collections/iphone-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "iPhone Accessories"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   },
@@ -290,7 +481,22 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Ultra 4"
+              "name": "Apple Watch Ultra 4 Ocean Band"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Ultra 4 Alpine Loop"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Ultra 4 Trail Loop"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Ultra 4 Milanese Loop"
             }
           }
         ]
@@ -300,7 +506,12 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Series 12"
+              "name": "Apple Watch Series 12 Sport Band"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Series 12 Milanese Loop"
             }
           }
         ]
@@ -310,7 +521,12 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Ultra 3"
+              "name": "Apple Watch Series 11 Sport Band"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Series 11 Milanese Loop"
             }
           }
         ]
@@ -320,7 +536,12 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Series 11"
+              "name": "Apple Watch Series 9 Sport Band"
+            }
+          },
+          {
+            "card": {
+              "name": "Apple Watch Series 9 Sport Loop"
             }
           }
         ]
@@ -330,7 +551,12 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch SE 3"
+              "name": "2026 Apple Watch SE Sport Band"
+            }
+          },
+          {
+            "card": {
+              "name": "2025 Apple Watch SE Sport Band"
             }
           }
         ]
@@ -340,20 +566,19 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Series 9"
+              "name": "2024 Apple Watch SE Sport Band"
+            }
+          },
+          {
+            "card": {
+              "name": "2023 Apple Watch SE Sport Band"
             }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/collections/apple-watch-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Apple Watch SE 2"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   },
@@ -364,40 +589,43 @@
     "products": [
       {
         "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a",
-        "collection": [
-          {
-            "card": {
-              "name": "AirPods 5"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/airpods-pro-3",
         "collection": [
           {
             "card": {
-              "name": "AirPods Pro"
+              "name": "AirPods Pro 3"
             }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/products/airpods-max-sky-blue",
-        "collection": [
-          {
-            "card": {
-              "name": "AirPods Max"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/airpods",
         "collection": [
           {
             "card": {
-              "name": "AirPods"
+              "name": "AirPods 5"
+            }
+          },
+          {
+            "card": {
+              "name": "AirPods 4"
+            }
+          },
+          {
+            "card": {
+              "name": "AirPods 4 with Active Noise Cancellation"
+            }
+          },
+          {
+            "card": {
+              "name": "AirPods (3rd generation) with MagSafe Charging Case"
             }
           }
         ]
@@ -407,20 +635,39 @@
         "collection": [
           {
             "card": {
-              "name": "Beats"
+              "name": "Beats 360 Over-Ear Headphones"
+            }
+          },
+          {
+            "card": {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds"
+            }
+          },
+          {
+            "card": {
+              "name": "Powerbeats Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "Beats Fit Pro"
+            }
+          },
+          {
+            "card": {
+              "name": "Beats Solo Buds"
+            }
+          },
+          {
+            "card": {
+              "name": "Beats Solo 4"
             }
           }
         ]
       },
       {
         "url": "https://www.machines.com.my/collections/music-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Music Accessories"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   },
@@ -431,73 +678,31 @@
     "products": [
       {
         "url": "https://www.machines.com.my/collections/mac-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Mac Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/ipad-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "iPad Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/iphone-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "iPhone Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/apple-watch-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Apple Watch Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/music-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "Music Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/apple-tv-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "TV & Home Accessories"
-            }
-          }
-        ]
+        "collection": []
       },
       {
         "url": "https://www.machines.com.my/collections/airtag-accessories",
-        "collection": [
-          {
-            "card": {
-              "name": "AirTag Accessories"
-            }
-          }
-        ]
+        "collection": []
       }
     ]
   }

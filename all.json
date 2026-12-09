@@ -510,12 +510,64 @@
         },
         {
           "url": "https://www.machines.com.my/collections/airpods",
-          "products": [],
+          "products": [
+            {
+              "name": "AirPods 5",
+              "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21439904_m_jpeg_1_1500x.jpg?v=1788984111"
+            },
+            {
+              "name": "AirPods 4",
+              "url": "https://www.machines.com.my/products/airpods-4-mxp63za-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371_1500x.jpg?v=1726225305"
+            },
+            {
+              "name": "AirPods 4 with Active Noise Cancellation",
+              "url": "https://www.machines.com.my/products/airpods-4-with-active-noise-cancellation-mxp93za-a",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a_1500x.jpg?v=1726225340"
+            },
+            {
+              "name": "AirPods (3rd generation) with MagSafe Charging Case",
+              "url": "https://www.machines.com.my/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/Airpods_PDP_Image_Position-1__WWEN_1500x.jpg?v=1705597285"
+            }
+          ],
           "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/beats",
-          "products": [],
+          "products": [
+            {
+              "name": "Beats 360 Over-Ear Headphones",
+              "url": "https://www.machines.com.my/products/beats-360-over-ear-headphones-sky-with-sky-performance-knit-cushions",
+              "image": "https://www.machines.com.my/cdn/shop/files/MJE14-a_1500x.jpg?v=1790560139"
+            },
+            {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand",
+              "image": "https://www.machines.com.my/cdn/shop/files/PowerbeatsPro2-JetBlack-1_1500x.jpg?v=1739844422"
+            },
+            {
+              "name": "Powerbeats Pro",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-my5d2zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/MY5D2_1500x.png?v=1705409683"
+            },
+            {
+              "name": "Beats Fit Pro",
+              "url": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a",
+              "image": "https://www.machines.com.my/cdn/shop/products/MK2F3_1500x.png?v=1705410115"
+            },
+            {
+              "name": "Beats Solo Buds",
+              "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red",
+              "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-RED-RGB-Angle01_v064_1500x.jpg?v=1719823902"
+            },
+            {
+              "name": "Beats Solo 4",
+              "url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black",
+              "image": "https://www.machines.com.my/cdn/shop/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0_1500x.jpg?v=1720681247"
+            }
+          ],
           "is_collection": true
         },
         {

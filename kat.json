@@ -9,7 +9,17 @@
         "collection": [
           {
             "card": {
-              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro"
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "colors": [
+                {
+                  "color": "Silver",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d_1500x.jpg?v=1793208553"
+                },
+                {
+                  "color": "Space Black",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-22335075_m_jpeg_1_1500x.jpg?v=1793208471"
+                }
+              ]
             }
           },
           {
@@ -99,7 +109,17 @@
         "collection": [
           {
             "card": {
-              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro"
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "colors": [
+                {
+                  "color": "Silver",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d_1500x.jpg?v=1793208553"
+                },
+                {
+                  "color": "Space Black",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-22335075_m_jpeg_1_1500x.jpg?v=1793208471"
+                }
+              ]
             }
           },
           {
@@ -395,7 +415,21 @@
         "collection": [
           {
             "card": {
-              "name": "iPhone 17 Pro"
+              "name": "iPhone 17 Pro",
+              "colors": [
+                {
+                  "color": "Cosmic Orange",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757459510"
+                },
+                {
+                  "color": "Deep Blue",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__MY-EN_90a24dbb-08e0-4f91-bd6c-e3da644f211c_1500x.jpg?v=1757459628"
+                },
+                {
+                  "color": "Silver",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_1500x.jpg?v=1757458555"
+                }
+              ]
             }
           },
           {
@@ -481,7 +515,17 @@
         "collection": [
           {
             "card": {
-              "name": "Apple Watch Ultra 4 Ocean Band"
+              "name": "Apple Watch Ultra 4 Ocean Band",
+              "colors": [
+                {
+                  "color": "Natural",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-21456992_m_jpeg_1_1500x.jpg?v=1788982711"
+                },
+                {
+                  "color": "Black",
+                  "imgurl": "https://www.machines.com.my/cdn/shop/files/IMG-21456976_m_jpeg_1_1500x.jpg?v=1788984000"
+                }
+              ]
             }
           },
           {

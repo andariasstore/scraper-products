@@ -6,35 +6,43 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/collections/imac",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-pro",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/mac-studio",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/mac-mini",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-neo",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/macbook-air",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/studio-display",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/mac-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     },
@@ -44,23 +52,28 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/collections/ipad-pro",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-air",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-mini",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-accessories-1",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     },
@@ -70,43 +83,53 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
-          "products": []
+          "products": [],
+          "is_collection": false
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-duo",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-17",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-17-pro",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone17e",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-air",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-16",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-15-pro",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-15",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     },
@@ -116,27 +139,33 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-12",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-11",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-series-9",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-se",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-se-2nd-gen",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     },
@@ -146,23 +175,28 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/collections/airpods-pro-3",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/products/airpods-max-sky-blue",
-          "products": []
+          "products": [],
+          "is_collection": false
         },
         {
           "url": "https://www.machines.com.my/collections/airpods",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/beats",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/music-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     },
@@ -172,31 +206,38 @@
       "collection_url": [
         {
           "url": "https://www.machines.com.my/collections/mac-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/ipad-accessories-1",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/iphone-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-watch-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/music-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/apple-tv-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         },
         {
           "url": "https://www.machines.com.my/collections/airtag-accessories",
-          "products": []
+          "products": [],
+          "is_collection": true
         }
       ]
     }

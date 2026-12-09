@@ -29,7 +29,24 @@
       "name": "iPhone 18 Pro Max",
       "url": "https://www.machines.com.my/products/iphone-18-pro-mjxn4x-a",
       "path": "iphone-18-pro-mjxn4x-a.js",
-      "color": []
+      "color": [
+        {
+          "name": "Burgundy",
+          "img_src": "https://www.machines.com.my/cdn/shop/files/IMG-21444028_m_jpeg_1_535fe3b5-f0e2-4334-ae46-56d8769e226d.jpg?v=1788983149&width=823"
+        },
+        {
+          "name": "Glacier",
+          "img_src": "https://www.machines.com.my/cdn/shop/files/IMG-21444050_m_jpeg_1_6a9141a7-8e50-4a5a-b827-cdead34b6a67.jpg?v=1788983736&width=823"
+        },
+        {
+          "name": "Silver",
+          "img_src": "https://www.machines.com.my/cdn/shop/files/IMG-21444005_m_jpeg_1_c0c7267f-f0e2-4334-ae46-56d8769e226d.jpg?v=1788983354&width=823"
+        },
+        {
+          "name": "Black",
+          "img_src": "https://www.machines.com.my/cdn/shop/files/IMG-21444064_m_jpeg_1_9b107ddc-bd6c-4a68-98a3-7dec182eb161.jpg?v=1788984109&width=823"
+        }
+      ]
     },
     {
       "name": "iPhone Duo",

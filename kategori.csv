@@ -1,8 +1,7 @@
-
-id,kategori,url_kategori
-1,Mac,https://www.machines.com.my/pages/mac
-2,iPad,https://www.machines.com.my/pages/ipad
-3,iPhone,https://www.machines.com.my/pages/iphone
-4,Apple Watch,https://www.machines.com.my/pages/apple-watch
-5,Music,https://www.machines.com.my/pages/music
-6,Apple Accessories,https://www.machines.com.my/pages/apple-accessories
+kategori_id,kategori,url_kategori
+Mac,Mac,https://www.machines.com.my/pages/mac
+iPad,iPad,https://www.machines.com.my/pages/ipad
+iPhone,iPhone,https://www.machines.com.my/pages/iphone
+AppleWatch,Apple Watch,https://www.machines.com.my/pages/apple-watch
+Music,Music,https://www.machines.com.my/pages/music
+AppleAccessories,Apple Accessories,https://www.machines.com.my/pages/apple-accessories

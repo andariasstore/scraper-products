@@ -1,0 +1,1973 @@
+{
+  "products": [
+    {
+      "id": 15666724864111,
+      "title": "14-inch MacBook Pro with PROLED XDR Display: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 1TB SSD - Space Black",
+      "handle": "14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a",
+      "body_html": "<p><meta charset=\"utf-8\">The 14-inch MacBook Pro in Space Black features the Apple M5 Pro chip with a 15-core CPU, 16-core GPU and 1TB SSD, bringing powerful performance and AI capabilities to professional and creative tasks. Its stunning PROLED XDR Display delivers spectacular brightness, contrast and colour, while Touch lets you interact directly onscreen.</p>",
+      "published_at": "2026-10-29T02:07:33+08:00",
+      "created_at": "2026-10-29T01:27:49+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "MacBookProPROLED",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 68044958957679,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MJ2K4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "11999.00",
+          "grams": 0,
+          "compare_at_price": "11999.00",
+          "position": 1,
+          "product_id": 15666724864111,
+          "created_at": "2026-10-29T01:27:50+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44927330189423,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 1,
+          "updated_at": "2026-10-29T01:27:51+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335075_m_jpeg_1.jpg?v=1793208471",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330222191,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 2,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335076_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330254959,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 3,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335077_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330287727,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 4,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335078_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330320495,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 5,
+          "updated_at": "2026-10-29T01:27:51+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335079_m_jpeg_1.jpg?v=1793208471",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330353263,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 6,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335080_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330386031,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 7,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335081_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330418799,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 8,
+          "updated_at": "2026-10-29T01:27:51+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335082_m_jpeg_1.jpg?v=1793208471",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927330451567,
+          "created_at": "2026-10-29T01:27:49+08:00",
+          "position": 9,
+          "updated_at": "2026-10-29T01:27:52+08:00",
+          "product_id": 15666724864111,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335083_m_jpeg_1.jpg?v=1793208472",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15666723160175,
+      "title": "16-inch MacBook Pro with PROLED XDR Display: Apple M5 Pro chip with 18-core CPU and 20-core GPU, 1TB SSD - Space Black",
+      "handle": "16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a",
+      "body_html": "<p><meta charset=\"utf-8\">The 16-inch MacBook Pro in Space Black brings incredible speed and powerful AI capabilities to professional workflows. With the Apple M5 Pro chip, 18-core CPU, 20-core GPU and 1TB SSD, it’s built for demanding tasks. Its PROLED XDR Display delivers spectacular visuals, while Touch lets you scroll, pinch and draw right onscreen.</p>",
+      "published_at": "2026-10-29T02:07:34+08:00",
+      "created_at": "2026-10-29T01:27:21+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "MacBookProPROLED",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 68044955811951,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MJ304ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "14499.00",
+          "grams": 0,
+          "compare_at_price": "14499.00",
+          "position": 1,
+          "product_id": 15666723160175,
+          "created_at": "2026-10-29T01:27:22+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44927316164719,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 1,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335059_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316197487,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 2,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335060_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316230255,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 3,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335061_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316263023,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 4,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335062_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316295791,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 5,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335063_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316328559,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 6,
+          "updated_at": "2026-10-29T01:27:23+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335064_m_jpeg_1.jpg?v=1793208443",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316361327,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 7,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335065_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316394095,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 8,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335066_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927316426863,
+          "created_at": "2026-10-29T01:27:21+08:00",
+          "position": 9,
+          "updated_at": "2026-10-29T01:27:24+08:00",
+          "product_id": 15666723160175,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335067_m_jpeg_1.jpg?v=1793208444",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15666728534127,
+      "title": "14-inch MacBook Pro with PROLED XDR Display: Apple M5 Max chip with 18-core CPU and 32-core GPU, 2TB SSD - Silver",
+      "handle": "14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a",
+      "body_html": "<p><meta charset=\"utf-8\">Built for demanding creative and professional tasks, the 14-inch MacBook Pro in Silver features the Apple M5 Max chip with an 18-core CPU, 32-core GPU and 2TB SSD. Experience powerful AI capabilities and spectacular visuals on the PROLED XDR Display, with Touch to scroll, pinch and draw right onscreen.</p>",
+      "published_at": "2026-10-29T02:07:31+08:00",
+      "created_at": "2026-10-29T01:28:28+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "MacBookProPROLED",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 68044963020911,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MJ2J4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "19299.00",
+          "grams": 0,
+          "compare_at_price": "19299.00",
+          "position": 1,
+          "product_id": 15666728534127,
+          "created_at": "2026-10-29T01:28:30+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44927348310127,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 1,
+          "updated_at": "2026-10-29T01:28:32+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335020_m_jpeg_1.jpg?v=1793208512",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348342895,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 2,
+          "updated_at": "2026-10-29T01:28:31+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335021_m_jpeg_1.jpg?v=1793208511",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348375663,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 3,
+          "updated_at": "2026-10-29T01:28:32+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335022_m_jpeg_1.jpg?v=1793208512",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348408431,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 4,
+          "updated_at": "2026-10-29T01:28:32+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335023_m_jpeg_1.jpg?v=1793208512",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348441199,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 5,
+          "updated_at": "2026-10-29T01:28:32+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335024_m_jpeg_1.jpg?v=1793208512",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348473967,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 6,
+          "updated_at": "2026-10-29T01:28:32+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335025_m_jpeg_1.jpg?v=1793208512",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348506735,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 7,
+          "updated_at": "2026-10-29T01:28:31+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335026_m_jpeg_1.jpg?v=1793208511",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348539503,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 8,
+          "updated_at": "2026-10-29T01:28:31+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335027_m_jpeg_1.jpg?v=1793208511",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927348572271,
+          "created_at": "2026-10-29T01:28:28+08:00",
+          "position": 9,
+          "updated_at": "2026-10-29T01:28:31+08:00",
+          "product_id": 15666728534127,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335028_m_jpeg_1.jpg?v=1793208511",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15666725126255,
+      "title": "16-inch MacBook Pro with PROLED XDR Display: Apple M5 Max chip with 18-core CPU and 32-core GPU, 2TB SSD - Space Black",
+      "handle": "16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a",
+      "body_html": "<p><meta charset=\"utf-8\">Power through demanding pro workflows with the 16-inch MacBook Pro in Space Black. Featuring the Apple M5 Max chip with an 18-core CPU, 32-core GPU and 2TB SSD, it delivers incredible speed and powerful AI capabilities. Its PROLED XDR Display brings spectacular visuals, with Touch for direct onscreen interaction.</p>",
+      "published_at": "2026-10-29T02:07:33+08:00",
+      "created_at": "2026-10-29T01:27:55+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "MacBookProPROLED",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 68044959285359,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MJ314ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "20499.00",
+          "grams": 0,
+          "compare_at_price": "20499.00",
+          "position": 1,
+          "product_id": 15666725126255,
+          "created_at": "2026-10-29T01:27:57+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44927333236847,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 1,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333269615,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 2,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335030_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333302383,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 3,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335031_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333335151,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 4,
+          "updated_at": "2026-10-29T01:27:58+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335032_m_jpeg_1.jpg?v=1793208478",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333367919,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 5,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335033_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333400687,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 6,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335034_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333433455,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 7,
+          "updated_at": "2026-10-29T01:27:58+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335035_m_jpeg_1.jpg?v=1793208478",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333466223,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 8,
+          "updated_at": "2026-10-29T01:27:58+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335036_m_jpeg_1.jpg?v=1793208478",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44927333498991,
+          "created_at": "2026-10-29T01:27:55+08:00",
+          "position": 9,
+          "updated_at": "2026-10-29T01:27:57+08:00",
+          "product_id": 15666725126255,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335037_m_jpeg_1.jpg?v=1793208477",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15659807801455,
+      "title": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Space Black",
+      "handle": "14-inch-macbook-pro-m6-mhwt4zp-a",
+      "body_html": "<p><meta charset=\"utf-8\">Experience powerful performance with the 14-inch MacBook Pro in Space Black. Featuring the Apple M6 chip with a 12-core CPU, 12-core GPU and 1TB SSD, it brings incredible speed to demanding workflows. Enjoy powerful on-device AI, all-day battery life and a stunning Liquid Retina XDR display.</p>",
+      "published_at": "2026-10-27T21:58:15+08:00",
+      "created_at": "2026-10-27T21:26:33+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "MacBookProM6",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 68027278983279,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MHWT4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "8299.00",
+          "grams": 0,
+          "compare_at_price": "8299.00",
+          "position": 1,
+          "product_id": 15659807801455,
+          "created_at": "2026-10-27T21:26:35+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44894315446383,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 1,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315479151,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 2,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335677_m_jpeg_1_c8d666be-de6e-4118-89f1-f206abd442c4.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315511919,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 3,
+          "updated_at": "2026-10-27T21:26:35+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335678_m_jpeg_1_1d949c5d-21af-4429-b940-d8f0723ff28c.jpg?v=1793107595",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315544687,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 4,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335679_m_jpeg_1_5bfd554a-c596-4756-9543-1495cc8d15fe.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315577455,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 5,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335680_m_jpeg_1_5ee71048-c409-4e18-96e4-4f45541b41d9.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315610223,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 6,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335681_m_jpeg_1_3755e89f-c3a9-4229-a297-0c43e11f2484.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315642991,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 7,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335682_m_jpeg_1_470ad536-4d7b-4ad2-8986-7e388d4317fe.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315675759,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 8,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335683_m_jpeg_1_48651aa5-965f-4421-a669-8ab36ab074fa.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 44894315708527,
+          "created_at": "2026-10-27T21:26:33+08:00",
+          "position": 9,
+          "updated_at": "2026-10-27T21:26:36+08:00",
+          "product_id": 15659807801455,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335684_m_jpeg_1_c84fba59-84b9-451e-9430-5e36750eef2c.jpg?v=1793107596",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14914929852527,
+      "title": "16-inch MacBook Pro: Apple M5 Pro chip with 18-core CPU and 20-core GPU, 1TB SSD - Space Black",
+      "handle": "16-inch-macbook-pro-m5-pro-mgea4zp-a",
+      "body_html": null,
+      "published_at": "2026-03-09T11:32:11+08:00",
+      "created_at": "2026-03-04T01:20:37+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 52761802375279,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MGEA4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "12499.00",
+          "grams": 0,
+          "compare_at_price": "12499.00",
+          "position": 1,
+          "product_id": 14914929852527,
+          "created_at": "2026-03-04T01:20:38+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40842882285679,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 1,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250391_m_jpeg_1_b81b4769-3736-4cc8-8abb-83ab4f41efbe.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882318447,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 2,
+          "updated_at": "2026-03-04T01:20:39+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250392_m_jpeg_1_fb5538ec-7106-4f8b-b8bd-ff97426480c2.jpg?v=1772558439",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882351215,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 3,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250393_m_jpeg_1_09e52316-be89-4a1f-8afc-5d9408216071.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882383983,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 4,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250394_m_jpeg_1_060f68a8-55e9-452d-a376-7449adcb7af6.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882416751,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 5,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250395_m_jpeg_1_39ff594d-2d21-46a3-9470-31573e292b72.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882449519,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 6,
+          "updated_at": "2026-03-04T01:20:39+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250396_m_jpeg_1_840c9a95-2472-471e-94a4-cf83a2f4b901.jpg?v=1772558439",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882482287,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 7,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250397_m_jpeg_1_d87ecedc-e41d-43af-b74f-a780360fa142.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882515055,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 8,
+          "updated_at": "2026-03-04T01:20:40+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250398_m_jpeg_1_72e94c60-908e-4f77-b076-df46091ac8ad.jpg?v=1772558440",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842882547823,
+          "created_at": "2026-03-04T01:20:37+08:00",
+          "position": 9,
+          "updated_at": "2026-03-04T01:20:39+08:00",
+          "product_id": 14914929852527,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250399_m_jpeg_1_0391f6fd-f0fb-4cc8-bb6b-4a4a242bab0d.jpg?v=1772558439",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14914928509039,
+      "title": "16-inch MacBook Pro: Apple M5 Max chip with 18-core CPU and 32-core GPU, 2TB SSD - Space Black",
+      "handle": "16-inch-macbook-pro-m5-max-mged4zp-a",
+      "body_html": null,
+      "published_at": "2026-03-09T11:32:11+08:00",
+      "created_at": "2026-03-04T01:19:59+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 52761798738031,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MGED4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "18499.00",
+          "grams": 0,
+          "compare_at_price": "18499.00",
+          "position": 1,
+          "product_id": 14914928509039,
+          "created_at": "2026-03-04T01:20:00+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40842873208943,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 1,
+          "updated_at": "2026-03-04T01:20:01+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250373_m_jpeg_1_bb4e1ff4-13d2-46ef-af25-433d901ea1a5.jpg?v=1772558401",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873241711,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 2,
+          "updated_at": "2026-03-04T01:20:01+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250374_m_jpeg_1_921248e1-6fae-455c-a58d-617d1b220d56.jpg?v=1772558401",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873274479,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 3,
+          "updated_at": "2026-03-04T01:20:01+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250375_m_jpeg_1_828d84e4-fe6c-4d0a-994e-dacdfd8a93b0.jpg?v=1772558401",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873307247,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 4,
+          "updated_at": "2026-03-04T01:20:02+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250376_m_jpeg_1_c9998193-4495-4ee4-ae55-362ec394836d.jpg?v=1772558402",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873340015,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 5,
+          "updated_at": "2026-03-04T01:20:02+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250377_m_jpeg_1_2a5e6af2-7a85-4d59-92c5-0441890ac411.jpg?v=1772558402",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873372783,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 6,
+          "updated_at": "2026-03-04T01:20:01+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250378_m_jpeg_1_58728025-0da6-4bc9-9410-b548b7488828.jpg?v=1772558401",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873405551,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 7,
+          "updated_at": "2026-03-04T01:20:02+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250379_m_jpeg_1_8631a4e8-cbfa-40f9-90e6-a90aed9c5012.jpg?v=1772558402",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873438319,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 8,
+          "updated_at": "2026-03-04T01:20:01+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250380_m_jpeg_1_865159de-a00e-4b0c-a2e4-24dd741649e7.jpg?v=1772558401",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842873471087,
+          "created_at": "2026-03-04T01:19:59+08:00",
+          "position": 9,
+          "updated_at": "2026-03-04T01:20:02+08:00",
+          "product_id": 14914928509039,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250381_m_jpeg_1_55eee62b-ad76-4d96-9036-e8f2d239a3e2.jpg?v=1772558402",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14914927951983,
+      "title": "14-inch MacBook Pro: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 1TB SSD - Silver",
+      "handle": "14-inch-macbook-pro-m5-pro-mgdn4zp-a",
+      "body_html": null,
+      "published_at": "2026-03-05T15:49:14+08:00",
+      "created_at": "2026-03-04T01:19:32+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 52761796968559,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MGDN4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "10299.00",
+          "grams": 0,
+          "compare_at_price": "10299.00",
+          "position": 1,
+          "product_id": 14914927951983,
+          "created_at": "2026-03-04T01:19:33+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40842866196591,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 1,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250346_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866229359,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 2,
+          "updated_at": "2026-03-04T01:19:35+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250347_m_jpeg_1.jpg?v=1772558375",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866262127,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 3,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250348_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866294895,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 4,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250349_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866327663,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 5,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250350_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866360431,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 6,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250351_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866393199,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 7,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250352_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866425967,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 8,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250353_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842866458735,
+          "created_at": "2026-03-04T01:19:32+08:00",
+          "position": 9,
+          "updated_at": "2026-03-04T01:19:34+08:00",
+          "product_id": 14914927951983,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250354_m_jpeg_1.jpg?v=1772558374",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14914929590383,
+      "title": "14-inch MacBook Pro: Apple M5 Max chip with 18-core CPU and 32-core GPU, 2TB SSD - Silver",
+      "handle": "14-inch-macbook-pro-m5-max-mgdq4zp-a",
+      "body_html": null,
+      "published_at": "2026-03-05T15:49:13+08:00",
+      "created_at": "2026-03-04T01:20:20+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 52761801719919,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MGDQ4ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "17599.00",
+          "grams": 0,
+          "compare_at_price": "17599.00",
+          "position": 1,
+          "product_id": 14914929590383,
+          "created_at": "2026-03-04T01:20:22+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40842879533167,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 1,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250328_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879565935,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 2,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250329_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879598703,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 3,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250330_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879631471,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 4,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250331_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879664239,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 5,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250332_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879697007,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 6,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250333_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879729775,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 7,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250334_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879762543,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 8,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250335_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 40842879795311,
+          "created_at": "2026-03-04T01:20:21+08:00",
+          "position": 9,
+          "updated_at": "2026-03-04T01:20:23+08:00",
+          "product_id": 14914929590383,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250336_m_jpeg_1.jpg?v=1772558423",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7907534536815,
+      "title": "14-inch MacBook Pro: Apple M5 chip with 10-core CPU and 10-core GPU, 512GB SSD - Silver",
+      "handle": "14-inch-macbook-pro-m5-mde44zp-a",
+      "body_html": "The 14-inch MacBook Pro with M5 brings next-generation speed and powerful on-device AI to personal, professional, and creative tasks. Featuring up to 24 hours of battery life and a Liquid Retina XDR display.",
+      "published_at": "2025-10-16T11:47:28+08:00",
+      "created_at": "2025-10-15T22:12:55+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 43737841270895,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MDE44ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "6999.00",
+          "grams": 0,
+          "compare_at_price": "6999.00",
+          "position": 1,
+          "product_id": 7907534536815,
+          "created_at": "2025-10-15T22:12:56+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39006077714543,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 1,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277027_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077747311,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 2,
+          "updated_at": "2025-10-15T22:12:57+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277028_m_jpeg_1.jpg?v=1760537577",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077780079,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 3,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277029_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077812847,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 4,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277030_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077845615,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 5,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277031_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077878383,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 6,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277032_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077911151,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 7,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277033_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077943919,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 8,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277034_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 39006077976687,
+          "created_at": "2025-10-15T22:12:55+08:00",
+          "position": 9,
+          "updated_at": "2025-10-15T22:12:58+08:00",
+          "product_id": 7907534536815,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18277035_m_jpeg_1.jpg?v=1760537578",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7196756344943,
+      "title": "14-inch MacBook Pro: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+      "handle": "14-inch-macbook-pro-m3-mtl73zp-a",
+      "body_html": "<p>The 14-inch MacBook Pro blasts forward with M3, an incredibly advanced chip that brings serious speed and capability. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal.</p>",
+      "published_at": "2024-01-23T00:07:07+08:00",
+      "created_at": "2023-12-08T11:16:46+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 41271027859567,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MTL73ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "4699.00",
+          "grams": 0,
+          "compare_at_price": "7499.00",
+          "position": 1,
+          "product_id": 7196756344943,
+          "created_at": "2023-12-08T11:16:46+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 33006019772527,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 1,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019805295,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 2,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_2__GBEN_96d93fad-684a-42f6-b4fc-a6c786d0b877.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019838063,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 3,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_3__GBEN_afa6d836-a338-466a-8ab7-d6d89e7bf470.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019870831,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 4,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_4__GBEN_12835110-09fb-4411-9496-b3f156245792.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019903599,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 5,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_5__GBEN_6be43584-5a0d-4291-9737-1dbf020c57bf.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019936367,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 6,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_6__GBEN_8296a9e0-24c0-41c5-b2af-0e7694370207.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006019969135,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 7,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_7__GBEN_bf1e95f5-5848-452d-8c4f-bbdd6cc916ca.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006020001903,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 8,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_8__GBEN_93bde834-305d-42a2-8cc0-275782bbaf4f.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006020034671,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 9,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_9__GBEN_2665cf7c-cb80-4b82-9425-6f162d7ff6d1.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006020067439,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 10,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_10__GBEN_86238399-aac4-43dc-9630-9c63445ba300.jpg?v=1705410350",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006020100207,
+          "created_at": "2024-01-16T21:05:50+08:00",
+          "position": 11,
+          "updated_at": "2024-01-16T21:05:50+08:00",
+          "product_id": 7196756344943,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTL73ZP-A_spacegrey_mbp-14-spacegray-cto-hero-202310_SW_COLOR.png?v=1705410350",
+          "width": 96,
+          "height": 96
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7196754804847,
+      "title": "16-inch MacBook Pro: Apple M3 Pro chip with 12‑core CPU and 18‑core GPU, 512GB SSD - Space Black",
+      "handle": "16-inch-macbook-pro-m3-pro-mrw23zp-a",
+      "body_html": "<p>The 16-inch MacBook Pro blasts forward with M3 Pro and M3 Max, radically advanced chips that bring massive performance and capabilities for the most extreme workflows. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal. Now in a new colour: Space Black.</p>",
+      "published_at": "2024-01-23T00:07:46+08:00",
+      "created_at": "2023-12-08T11:03:06+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 41271020257391,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MRW23ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "8999.00",
+          "grams": 0,
+          "compare_at_price": "13599.00",
+          "position": 1,
+          "product_id": 7196754804847,
+          "created_at": "2023-12-08T11:03:06+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 33006102347887,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 1,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102380655,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 2,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_e80a2fac-329a-4313-8148-7da54a8518df.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102413423,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 3,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_c8878b75-fe80-4805-8433-4e6b1695008d.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102446191,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 4,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_cd3fec97-f8f1-4939-bfb2-71bed77dc6d8.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102478959,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 5,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_cf892d74-0e7b-4fee-a667-5e592624a616.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102511727,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 6,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_b30c42a1-d8f6-4505-86f0-a1ba508e1e31.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102544495,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 7,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_5d54e218-80b5-4930-af91-b6674bf2b4e2.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102577263,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 8,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_6b56ceb4-68b2-444e-9c98-c8de060660e5.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102610031,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 9,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_65931680-d8e8-47d0-89f7-26fb1b4d7a1b.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102642799,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 10,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_6bc4aed3-8df2-46c3-97c9-bb4685b062ba.jpg?v=1705411344",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006102675567,
+          "created_at": "2024-01-16T21:22:24+08:00",
+          "position": 11,
+          "updated_at": "2024-01-16T21:22:24+08:00",
+          "product_id": 7196754804847,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MRW23ZP-A_spaceblack_mbp-16-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411344",
+          "width": 96,
+          "height": 96
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7196754739311,
+      "title": "14-inch MacBook Pro: Apple M3 Pro chip with 11‑core CPU and 14‑core GPU, 512GB SSD - Space Black",
+      "handle": "14-inch-macbook-pro-m3-pro-mrx33zp-a",
+      "body_html": "<p>The 14-inch MacBook Pro blasts forward with M3 Pro and M3 Max, radically advanced chips that drive even greater performance for more demanding workflows. With best-in-class battery life — up to 18 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal. Now in a new colour: Space Black.</p>",
+      "published_at": "2024-01-23T00:07:47+08:00",
+      "created_at": "2023-12-08T11:02:38+08:00",
+      "updated_at": "2026-12-10T08:54:13+08:00",
+      "vendor": "Apple",
+      "product_type": "Mac",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "variants": [
+        {
+          "id": 41271019864175,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MRX33ZP/A",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "6999.00",
+          "grams": 0,
+          "compare_at_price": "9999.00",
+          "position": 1,
+          "product_id": 7196754739311,
+          "created_at": "2023-12-08T11:02:38+08:00",
+          "updated_at": "2026-12-10T08:54:13+08:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 33006104412271,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 1,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_07888433-c004-4451-96b6-dbdbe5b4beb1.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104445039,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 2,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_10577bbd-55f0-47d2-a2ad-a6d5e3006a4c.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104477807,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 3,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_d243039d-d8ba-4dc8-9984-a8e6607682d4.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104510575,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 4,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_5cd26805-5957-4bdd-820a-6d1aa3ca83fc.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104543343,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 5,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_19c30514-2527-4449-9d4a-0b71efa2551b.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104576111,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 6,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_45d55e08-3510-4fb3-87ef-5a557e1d68c5.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104608879,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 7,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_c88e88b6-d3ee-4efe-8f95-d9da19784b46.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104641647,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 8,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_84e920cf-443a-470b-8e5b-91a1ce0f7a1e.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104674415,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 9,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_3d4abe2d-ccc7-45c2-9a66-617fc3bd8c6c.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104707183,
+          "created_at": "2024-01-16T21:22:57+08:00",
+          "position": 10,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_2debf61c-b0a1-4282-ba8e-767f3c9f2916.jpg?v=1705411376",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "id": 33006104739951,
+          "created_at": "2024-01-16T21:22:56+08:00",
+          "position": 11,
+          "updated_at": "2024-01-16T21:22:56+08:00",
+          "product_id": 7196754739311,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MRX33ZP-A_spaceblack_mbp-14-m3-max-pro-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411376",
+          "width": 96,
+          "height": 96
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

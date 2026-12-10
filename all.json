@@ -14,7 +14,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Blue",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -23,7 +24,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Purple",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -32,7 +34,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Pink",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -41,7 +44,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Orange",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -50,7 +54,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Yellow",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -59,7 +64,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Green",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M6",
@@ -68,7 +74,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
               "color": "Silver",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -77,7 +84,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Purple",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -86,7 +94,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Pink",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -95,7 +104,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Blue",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -104,7 +114,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Green",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -113,7 +124,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Orange",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -122,7 +134,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M4",
@@ -131,7 +144,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
               "color": "Yellow",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -140,7 +154,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Green",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -149,7 +164,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Blue",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -158,7 +174,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Yellow",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -167,7 +184,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Pink",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -176,7 +194,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -185,7 +204,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Orange",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "24-inch iMac with Retina 4.5K display M3",
@@ -194,7 +214,8 @@
               "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
               "color": "Purple",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -209,7 +230,8 @@
               "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-pro",
               "color": "Silver",
               "price": 11999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
@@ -218,7 +240,8 @@
               "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-pro",
               "color": "Space Black",
               "price": 11999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
@@ -227,7 +250,8 @@
               "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-pro",
               "color": "Silver",
               "price": 14499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
@@ -236,7 +260,8 @@
               "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-pro",
               "color": "Space Black",
               "price": 14499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max",
@@ -245,7 +270,8 @@
               "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-max",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max",
@@ -254,7 +280,8 @@
               "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-max",
               "color": "Space Black",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max",
@@ -263,7 +290,8 @@
               "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-max",
               "color": "Silver",
               "price": 20499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max",
@@ -272,7 +300,8 @@
               "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-max",
               "color": "Space Black",
               "price": 20499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M6",
@@ -281,7 +310,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m6",
               "color": "Silver",
               "price": 8299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M6",
@@ -290,7 +320,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m6",
               "color": "Space Black",
               "price": 8299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M5 Pro",
@@ -299,7 +330,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m5-pro",
               "color": "Silver",
               "price": 12499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M5 Pro",
@@ -308,7 +340,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m5-pro",
               "color": "Space Black",
               "price": 12499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M5 Max",
@@ -317,7 +350,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m5-max",
               "color": "Silver",
               "price": 18499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M5 Max",
@@ -326,7 +360,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m5-max",
               "color": "Space Black",
               "price": 18499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5 Pro",
@@ -335,7 +370,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5-pro",
               "color": "Space Black",
               "price": 10299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5 Pro",
@@ -344,7 +380,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5-pro",
               "color": "Silver",
               "price": 10299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5 Max",
@@ -353,7 +390,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5-max",
               "color": "Space Black",
               "price": 17599,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5 Max",
@@ -362,7 +400,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5-max",
               "color": "Silver",
               "price": 17599,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5",
@@ -371,7 +410,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5",
               "color": "Space Black",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M5",
@@ -380,7 +420,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m5",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M3",
@@ -389,7 +430,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m3",
               "color": "Space Grey",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M3",
@@ -398,7 +440,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m3",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M3 Pro",
@@ -407,7 +450,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m3-pro",
               "color": "Space Black",
               "price": 8999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "16-inch MacBook Pro M3 Pro",
@@ -416,7 +460,8 @@
               "group": "apl-ps-16-inch-macbook-pro-m3-pro",
               "color": "Silver",
               "price": 8999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M3 Pro",
@@ -425,7 +470,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m3-pro",
               "color": "Space Black",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "14-inch MacBook Pro M3 Pro",
@@ -434,7 +480,8 @@
               "group": "apl-ps-14-inch-macbook-pro-m3-pro",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -449,7 +496,8 @@
               "group": "apl_ps_mac-studio-2026",
               "color": null,
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -464,7 +512,8 @@
               "group": "apl-ps-mac-mini-m5-pro",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "Mac mini M6",
@@ -473,7 +522,8 @@
               "group": "apl-ps-mac-mini-m6",
               "color": "Silver",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "Mac mini M4",
@@ -482,7 +532,8 @@
               "group": "apl-ps-mac-mini-m4",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -497,7 +548,8 @@
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Blush",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Neo",
@@ -506,7 +558,8 @@
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Citrus",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Neo",
@@ -515,7 +568,8 @@
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Indigo",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Neo",
@@ -524,7 +578,8 @@
               "group": "apl-ps-13-inch-macbook-neo",
               "color": "Silver",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -539,7 +594,8 @@
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Starlight",
               "price": 5799,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -548,7 +604,8 @@
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Sky Blue",
               "price": 5799,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -557,7 +614,8 @@
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Silver",
               "price": 5799,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M5",
@@ -566,7 +624,8 @@
               "group": "apl-ps-15-inch-macbook-air-m5",
               "color": "Midnight",
               "price": 5799,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -575,7 +634,8 @@
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Starlight",
               "price": 4999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -584,7 +644,8 @@
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Sky Blue",
               "price": 4999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -593,7 +654,8 @@
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Silver",
               "price": 4999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "13-inch MacBook Air M5",
@@ -602,7 +664,8 @@
               "group": "apl-ps-13-inch-macbook-air-m5",
               "color": "Midnight",
               "price": 4999,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -611,7 +674,8 @@
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Midnight",
               "price": 5299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -620,7 +684,8 @@
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Starlight",
               "price": 5299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -629,7 +694,8 @@
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Space Gray",
               "price": 5299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M3",
@@ -638,7 +704,8 @@
               "group": "apl-ps-15-inch-macbook-air-m3",
               "color": "Silver",
               "price": 5299,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M2",
@@ -647,7 +714,8 @@
               "group": "apl-ps-15-inch-macbook-air-m2",
               "color": "Midnight",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "15-inch MacBook Air M2",
@@ -656,7 +724,8 @@
               "group": "apl-ps-15-inch-macbook-air-m2",
               "color": "Starlight",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -671,7 +740,8 @@
               "group": "machines_studio-display-2026",
               "color": "Standard glass",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "Studio Display",
@@ -680,7 +750,8 @@
               "group": "machines_studio-display-2026",
               "color": "Nano-texture glass",
               "price": 6499,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "Studio Display XDR",
@@ -689,7 +760,8 @@
               "group": "machines_studio-display-xdr-2026",
               "color": "Standard glass",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             },
             {
               "name": "Studio Display XDR",
@@ -698,7 +770,8 @@
               "group": "machines_studio-display-xdr-2026",
               "color": "Nano-texture glass",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "mac"
             }
           ],
           "is_collection": true
@@ -724,7 +797,8 @@
               "group": "apl-ps-11-inch-ipad-pro-m5",
               "color": "Space Black",
               "price": 5499,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Pro M5",
@@ -733,7 +807,8 @@
               "group": "apl-ps-11-inch-ipad-pro-m5",
               "color": "Silver",
               "price": 5499,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "13-inch iPad Pro M5",
@@ -742,7 +817,8 @@
               "group": "apl-ps-13-inch-ipad-pro-m5",
               "color": "Space Black",
               "price": 6799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "13-inch iPad Pro M5",
@@ -751,7 +827,8 @@
               "group": "apl-ps-13-inch-ipad-pro-m5",
               "color": "Silver",
               "price": 6799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2022 12.9-inch iPad Pro",
@@ -760,7 +837,8 @@
               "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
               "color": "Space Grey",
               "price": 4449,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2022 12.9-inch iPad Pro",
@@ -769,7 +847,8 @@
               "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
               "color": "Silver",
               "price": 4449,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2022 11-inch iPad Pro",
@@ -778,7 +857,8 @@
               "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
               "color": "Space Grey",
               "price": 4449,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2022 11-inch iPad Pro",
@@ -787,7 +867,8 @@
               "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
               "color": "Silver",
               "price": 4449,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             }
           ],
           "is_collection": true
@@ -802,7 +883,8 @@
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Starlight",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "13-inch iPad Air M4",
@@ -811,7 +893,8 @@
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Space Grey",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "13-inch iPad Air M4",
@@ -820,7 +903,8 @@
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Purple",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "13-inch iPad Air M4",
@@ -829,7 +913,8 @@
               "group": "apl-ps-13-inch-ipad-air-m4",
               "color": "Blue",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M4",
@@ -838,7 +923,8 @@
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Starlight",
               "price": 2899,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M4",
@@ -847,7 +933,8 @@
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Space Grey",
               "price": 2899,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M4",
@@ -856,7 +943,8 @@
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Purple",
               "price": 2899,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M4",
@@ -865,7 +953,8 @@
               "group": "apl-ps-11-inch-ipad-air-m4",
               "color": "Blue",
               "price": 2899,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M3",
@@ -874,7 +963,8 @@
               "group": "apl-ps-11-inch-ipad-air-m3",
               "color": "Space Gray",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M3",
@@ -883,7 +973,8 @@
               "group": "apl-ps-11-inch-ipad-air-m3",
               "color": "Blue",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M3",
@@ -892,7 +983,8 @@
               "group": "apl-ps-11-inch-ipad-air-m3",
               "color": "Purple",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M3",
@@ -901,7 +993,8 @@
               "group": "apl-ps-11-inch-ipad-air-m3",
               "color": "Starlight",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M2",
@@ -910,7 +1003,8 @@
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Space Grey",
               "price": 4099,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M2",
@@ -919,7 +1013,8 @@
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Blue",
               "price": 4099,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M2",
@@ -928,7 +1023,8 @@
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Purple",
               "price": 4099,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "11-inch iPad Air M2",
@@ -937,7 +1033,8 @@
               "group": "apl-ps-11-inch-ipad-air-m2",
               "color": "Starlight",
               "price": 4099,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             }
           ],
           "is_collection": true
@@ -952,7 +1049,8 @@
               "group": "apl-ps-2025-ipad-a16",
               "color": "Blue",
               "price": 2049,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2025 iPad",
@@ -961,7 +1059,8 @@
               "group": "apl-ps-2025-ipad-a16",
               "color": "Pink",
               "price": 2049,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2025 iPad",
@@ -970,7 +1069,8 @@
               "group": "apl-ps-2025-ipad-a16",
               "color": "Yellow",
               "price": 2049,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "2025 iPad",
@@ -979,7 +1079,8 @@
               "group": "apl-ps-2025-ipad-a16",
               "color": "Silver",
               "price": 2049,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             }
           ],
           "is_collection": true
@@ -994,7 +1095,8 @@
               "group": "apl-ps-ipad-mini-a20-pro",
               "color": "Midnight",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "iPad mini A20 Pro",
@@ -1003,7 +1105,8 @@
               "group": "apl-ps-ipad-mini-a20-pro",
               "color": "Starlight",
               "price": 2999,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "iPad mini A17 Pro",
@@ -1012,7 +1115,8 @@
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Purple",
               "price": 2699,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "iPad mini A17 Pro",
@@ -1021,7 +1125,8 @@
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Starlight",
               "price": 2699,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "iPad mini A17 Pro",
@@ -1030,7 +1135,8 @@
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Blue",
               "price": 2699,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             },
             {
               "name": "iPad mini A17 Pro",
@@ -1039,7 +1145,8 @@
               "group": "apl-ps-ipad-mini-a17-pro",
               "color": "Space Gray",
               "price": 2699,
-              "size": null
+              "size": null,
+              "product_type": "ipad"
             }
           ],
           "is_collection": true
@@ -1070,7 +1177,8 @@
               "group": "apl-ps-iphone-duo",
               "color": "Star White",
               "price": 9499,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone Duo",
@@ -1079,7 +1187,8 @@
               "group": "apl-ps-iphone-duo",
               "color": "Night Sky",
               "price": 9499,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1094,7 +1203,8 @@
               "group": "m_iphone-17",
               "color": "Black",
               "price": 4299,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17",
@@ -1103,7 +1213,8 @@
               "group": "m_iphone-17",
               "color": "White",
               "price": 4299,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17",
@@ -1112,7 +1223,8 @@
               "group": "m_iphone-17",
               "color": "Lavender",
               "price": 4299,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17",
@@ -1121,7 +1233,8 @@
               "group": "m_iphone-17",
               "color": "Sage",
               "price": 4299,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17",
@@ -1130,7 +1243,8 @@
               "group": "m_iphone-17",
               "color": "Mist Blue",
               "price": 4299,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1145,7 +1259,8 @@
               "group": "m_iphone-17-pro",
               "color": "Cosmic Orange",
               "price": 4899,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17 Pro",
@@ -1154,7 +1269,8 @@
               "group": "m_iphone-17-pro",
               "color": "Deep Blue",
               "price": 4899,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17 Pro",
@@ -1163,7 +1279,8 @@
               "group": "m_iphone-17-pro",
               "color": "Silver",
               "price": 4899,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1172,7 +1289,8 @@
               "group": "m_iphone-17-pro-max",
               "color": "Cosmic Orange",
               "price": 5399,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1181,7 +1299,8 @@
               "group": "m_iphone-17-pro-max",
               "color": "Deep Blue",
               "price": 5399,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17 Pro Max",
@@ -1190,7 +1309,8 @@
               "group": "m_iphone-17-pro-max",
               "color": "Silver",
               "price": 5399,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1205,7 +1325,8 @@
               "group": "machines_iphone-17e",
               "color": "Soft Pink",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17e",
@@ -1214,7 +1335,8 @@
               "group": "machines_iphone-17e",
               "color": "White",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 17e",
@@ -1223,7 +1345,8 @@
               "group": "machines_iphone-17e",
               "color": "Black",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1238,7 +1361,8 @@
               "group": "m_iphone-air",
               "color": "Cloud White",
               "price": 3699,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone Air",
@@ -1247,7 +1371,8 @@
               "group": "m_iphone-air",
               "color": "Light Gold",
               "price": 3699,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone Air",
@@ -1256,7 +1381,8 @@
               "group": "m_iphone-air",
               "color": "Sky Blue",
               "price": 3699,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone Air",
@@ -1265,7 +1391,8 @@
               "group": "m_iphone-air",
               "color": "Space Black",
               "price": 3699,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1280,7 +1407,8 @@
               "group": "apl-ps-iphone-16",
               "color": "Ultramarine",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16",
@@ -1289,7 +1417,8 @@
               "group": "apl-ps-iphone-16",
               "color": "Teal",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16",
@@ -1298,7 +1427,8 @@
               "group": "apl-ps-iphone-16",
               "color": "Pink",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16",
@@ -1307,7 +1437,8 @@
               "group": "apl-ps-iphone-16",
               "color": "White",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16",
@@ -1316,7 +1447,8 @@
               "group": "apl-ps-iphone-16",
               "color": "Black",
               "price": 3799,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16 Plus",
@@ -1325,7 +1457,8 @@
               "group": "apl-ps-iphone-16-plus",
               "color": "Ultramarine",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16 Plus",
@@ -1334,7 +1467,8 @@
               "group": "apl-ps-iphone-16-plus",
               "color": "Teal",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16 Plus",
@@ -1343,7 +1477,8 @@
               "group": "apl-ps-iphone-16-plus",
               "color": "Pink",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 16 Plus",
@@ -1352,7 +1487,8 @@
               "group": "apl-ps-iphone-16-plus",
               "color": "White",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1367,7 +1503,8 @@
               "group": "apl-ps-iphone-15-pro-max",
               "color": "Blue Titanium",
               "price": 7499,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1382,7 +1519,8 @@
               "group": "apl-ps-iphone-15",
               "color": "Pink",
               "price": 3199,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15",
@@ -1391,7 +1529,8 @@
               "group": "apl-ps-iphone-15",
               "color": "Blue",
               "price": 3199,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15",
@@ -1400,7 +1539,8 @@
               "group": "apl-ps-iphone-15",
               "color": "Black",
               "price": 3199,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15 Plus",
@@ -1409,7 +1549,8 @@
               "group": "apl-ps-iphone-15-plus",
               "color": "Pink",
               "price": 3999,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15 Plus",
@@ -1418,7 +1559,8 @@
               "group": "apl-ps-iphone-15-plus",
               "color": "Yellow",
               "price": 3999,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15 Plus",
@@ -1427,7 +1569,8 @@
               "group": "apl-ps-iphone-15-plus",
               "color": "Green",
               "price": 3999,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15 Plus",
@@ -1436,7 +1579,8 @@
               "group": "apl-ps-iphone-15-plus",
               "color": "Blue",
               "price": 3999,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             },
             {
               "name": "iPhone 15 Plus",
@@ -1445,7 +1589,8 @@
               "group": "apl-ps-iphone-15-plus",
               "color": "Black",
               "price": 3999,
-              "size": null
+              "size": null,
+              "product_type": "iphone"
             }
           ],
           "is_collection": true
@@ -1471,7 +1616,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Dark Bronze",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1480,7 +1626,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Light Gold",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1489,7 +1636,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Black",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1498,7 +1646,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Space Grey",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1507,7 +1656,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Pearl White",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1516,7 +1666,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Night Blue",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1525,7 +1676,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Natural",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Sport Band",
@@ -1534,7 +1686,8 @@
               "group": "apl-ps-apple-watch-series-12-sport-band",
               "color": "Radiant Gold",
               "price": 1499,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Milanese Loop",
@@ -1543,7 +1696,8 @@
               "group": "apl-ps-apple-watch-series-12-milanese-loop",
               "color": "Dark Bronze",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Milanese Loop",
@@ -1552,7 +1706,8 @@
               "group": "apl-ps-apple-watch-series-12-milanese-loop",
               "color": "Radiant Gold",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 12 Milanese Loop",
@@ -1561,7 +1716,8 @@
               "group": "apl-ps-apple-watch-series-12-milanese-loop",
               "color": "Natural",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             }
           ],
           "is_collection": true
@@ -1576,7 +1732,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Space Gray",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1585,7 +1742,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1594,7 +1752,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Rose Gold",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1603,7 +1762,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Jet Black",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1612,7 +1772,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Natural",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1621,7 +1782,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Gold",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Sport Band",
@@ -1630,7 +1792,8 @@
               "group": "apl-ps-apple-watch-series-11-sport-band",
               "color": "Slate",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Milanese Loop",
@@ -1639,7 +1802,8 @@
               "group": "apl-ps-apple-watch-series-11-milanese-loop",
               "color": "Natural",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Milanese Loop",
@@ -1648,7 +1812,8 @@
               "group": "apl-ps-apple-watch-series-11-milanese-loop",
               "color": "Gold",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 11 Milanese Loop",
@@ -1657,7 +1822,8 @@
               "group": "apl-ps-apple-watch-series-11-milanese-loop",
               "color": "Slate",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             }
           ],
           "is_collection": true
@@ -1672,7 +1838,8 @@
               "group": "apl-ps-apple-watch-series-9-sport-band",
               "color": "(PRODUCT)RED",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 9 Sport Band",
@@ -1681,7 +1848,8 @@
               "group": "apl-ps-apple-watch-series-9-sport-band",
               "color": "Pink",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "Apple Watch Series 9 Sport Loop",
@@ -1690,7 +1858,8 @@
               "group": "apl-ps-apple-watch-series-9-sport-loop",
               "color": "Pink",
               "price": 1299,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             }
           ],
           "is_collection": true
@@ -1705,7 +1874,8 @@
               "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
               "color": "Midnight",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2026 Apple Watch SE Sport Band",
@@ -1714,7 +1884,8 @@
               "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
               "color": "Starlight",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2025 Apple Watch SE Sport Band",
@@ -1723,7 +1894,8 @@
               "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
               "color": "Midnight",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2025 Apple Watch SE Sport Band",
@@ -1732,7 +1904,8 @@
               "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
               "color": "Starlight",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             }
           ],
           "is_collection": true
@@ -1747,7 +1920,8 @@
               "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
               "color": "Midnight",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2024 Apple Watch SE Sport Band",
@@ -1756,7 +1930,8 @@
               "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
               "color": "Starlight",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2024 Apple Watch SE Sport Band",
@@ -1765,7 +1940,8 @@
               "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
               "color": "Silver",
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             },
             {
               "name": "2023 Apple Watch SE Sport Band",
@@ -1774,7 +1950,8 @@
               "group": "apl-ps-2023-apple-watch-se-sport-band-2nd-generation",
               "color": "Silver",
               "price": 849,
-              "size": null
+              "size": null,
+              "product_type": "applewatch"
             }
           ],
           "is_collection": true
@@ -1800,7 +1977,8 @@
               "group": "machines-airpods-pro-3",
               "color": null,
               "price": 799,
-              "size": null
+              "size": null,
+              "product_type": "music"
             }
           ],
           "is_collection": true
@@ -1820,7 +1998,8 @@
               "group": "apl-ps-airpods-5",
               "color": "AirPods 5",
               "price": 599,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "AirPods 4",
@@ -1829,7 +2008,8 @@
               "group": "apl-ps-airpods-4",
               "color": null,
               "price": 509,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "AirPods 4 with Active Noise Cancellation",
@@ -1838,7 +2018,8 @@
               "group": "apl-ps-airpods-4-with-active-noise-cancellation",
               "color": null,
               "price": 649,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "AirPods (3rd generation) with MagSafe Charging Case",
@@ -1847,7 +2028,8 @@
               "group": "apl-ps-airpods-3rd-generation-with-magsafe-charging-case",
               "color": null,
               "price": null,
-              "size": null
+              "size": null,
+              "product_type": "music"
             }
           ],
           "is_collection": true
@@ -1862,7 +2044,8 @@
               "group": "apl_ps_beats-360-over-ear-headphones",
               "color": null,
               "price": 1249,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1871,7 +2054,8 @@
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Electric Orange",
               "price": 1049,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1880,7 +2064,8 @@
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Hyper Purple",
               "price": 1049,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1889,7 +2074,8 @@
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Quick Sand",
               "price": 1049,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Powerbeats Pro 2 — High-Performance Earbuds",
@@ -1898,7 +2084,8 @@
               "group": "powerbeats-pro-2-high-performance-earbuds",
               "color": "Jet Black",
               "price": 1049,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Powerbeats Pro",
@@ -1907,7 +2094,8 @@
               "group": "apl-ps-powerbeats-pro",
               "color": "Ivory",
               "price": 1049,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Fit Pro",
@@ -1916,7 +2104,8 @@
               "group": "apl-ps-beats-fit-pro",
               "color": "Sage Grey",
               "price": 849,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Fit Pro",
@@ -1925,7 +2114,8 @@
               "group": "apl-ps-beats-fit-pro",
               "color": "Stone Purple",
               "price": 849,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Fit Pro",
@@ -1934,7 +2124,8 @@
               "group": "apl-ps-beats-fit-pro",
               "color": "White",
               "price": 849,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Fit Pro",
@@ -1943,7 +2134,8 @@
               "group": "apl-ps-beats-fit-pro",
               "color": "Black",
               "price": 849,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo Buds",
@@ -1952,7 +2144,8 @@
               "group": "apl_ps_beats-solo-buds",
               "color": "Matt Black",
               "price": 349,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo Buds",
@@ -1961,7 +2154,8 @@
               "group": "apl_ps_beats-solo-buds",
               "color": "Storm Grey",
               "price": 349,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo Buds",
@@ -1970,7 +2164,8 @@
               "group": "apl_ps_beats-solo-buds",
               "color": "Arctic Purple",
               "price": 349,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo Buds",
@@ -1979,7 +2174,8 @@
               "group": "apl_ps_beats-solo-buds",
               "color": "Transparent Red",
               "price": 349,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo 4",
@@ -1988,7 +2184,8 @@
               "group": "apl_ps_beats-solo_4",
               "color": "Matt Black",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo 4",
@@ -1997,7 +2194,8 @@
               "group": "apl_ps_beats-solo_4",
               "color": "Slate Blue",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "music"
             },
             {
               "name": "Beats Solo 4",
@@ -2006,7 +2204,8 @@
               "group": "apl_ps_beats-solo_4",
               "color": "Cloud Pink",
               "price": 899,
-              "size": null
+              "size": null,
+              "product_type": "music"
             }
           ],
           "is_collection": true

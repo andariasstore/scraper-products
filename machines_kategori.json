@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "kategori_id": "mac",
+      "url_kategori": "https://www.machines.com.my/pages/mac"
+    },
+    {
+      "kategori_id": "ipad",
+      "url_kategori": "https://www.machines.com.my/pages/ipad"
+    },
+    {
+      "kategori_id": "iphone",
+      "url_kategori": "https://www.machines.com.my/pages/iphone"
+    },
+    {
+      "kategori_id": "applewatch",
+      "url_kategori": "https://www.machines.com.my/pages/apple-watch"
+    },
+    {
+      "kategori_id": "music",
+      "url_kategori": "https://www.machines.com.my/pages/music"
+    },
+    {
+      "kategori_id": "tv",
+      "url_kategori": "https://www.machines.com.my/pages/tv"
+    },
+    {
+      "kategori_id": "appleaccessories",
+      "url_kategori": "https://www.machines.com.my/pages/apple-accessories"
+    }
+  ]
+}
